@@ -1,0 +1,21 @@
+{
+ "name": "剧本30",
+ "totalPieces": 188,
+ "units": 28,
+ "french": 15,
+ "allied": 13,
+ "other": 0,
+ "terrain": 11,
+ "terrainCounts": {
+  "高地": 6,
+  "城镇": 2,
+  "森林": 3
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 67
+}

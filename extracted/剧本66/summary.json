@@ -1,0 +1,22 @@
+{
+ "name": "剧本66",
+ "totalPieces": 214,
+ "units": 46,
+ "french": 16,
+ "allied": 26,
+ "other": 4,
+ "terrain": 19,
+ "terrainCounts": {
+  "城镇": 3,
+  "森林": 4,
+  "高地": 6,
+  "崎岖高地": 6
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 87
+}

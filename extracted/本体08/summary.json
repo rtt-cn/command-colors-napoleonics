@@ -1,0 +1,21 @@
+{
+ "name": "本体08",
+ "totalPieces": 225,
+ "units": 36,
+ "french": 20,
+ "allied": 15,
+ "other": 1,
+ "terrain": 42,
+ "terrainCounts": {
+  "高地": 21,
+  "森林": 17,
+  "城镇": 4
+ },
+ "cards": 140,
+ "cardCounts": {
+  "指挥卡": 90,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 95
+}

@@ -1,0 +1,22 @@
+{
+ "name": "普鲁士04",
+ "totalPieces": 218,
+ "units": 48,
+ "french": 24,
+ "allied": 24,
+ "other": 0,
+ "terrain": 21,
+ "terrainCounts": {
+  "城镇": 4,
+  "风车": 1,
+  "森林": 6,
+  "高地": 10
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 106
+}

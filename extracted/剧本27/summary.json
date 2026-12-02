@@ -1,0 +1,25 @@
+{
+ "name": "剧本27",
+ "totalPieces": 228,
+ "units": 45,
+ "french": 21,
+ "allied": 24,
+ "other": 0,
+ "terrain": 34,
+ "terrainCounts": {
+  "高地": 15,
+  "森林": 3,
+  "城镇": 2,
+  "直河": 7,
+  "直桥": 1,
+  "弯道渡口": 2,
+  "弯河": 4
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 81
+}

@@ -1,0 +1,489 @@
+{
+ "french": [
+  {
+   "name": "法国轻步兵",
+   "x": 794,
+   "y": 1124,
+   "hex": "8,5",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻步兵.png",
+    "法国轻步兵3.png",
+    "法国轻步兵2.png",
+    "法国轻步兵1.png"
+   ]
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 1016,
+   "y": 1252,
+   "hex": "9,6",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国炮兵",
+   "x": 1164,
+   "y": 1252,
+   "hex": "9,7",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国炮兵.png",
+    "法国炮兵2.png",
+    "法国炮兵1.png"
+   ]
+  },
+  {
+   "name": "法国炮兵",
+   "x": 720,
+   "y": 1252,
+   "hex": "9,4",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国炮兵.png",
+    "法国炮兵2.png",
+    "法国炮兵1.png"
+   ]
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 424,
+   "y": 1252,
+   "hex": "9,2",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 1683,
+   "y": 1124,
+   "hex": "8,11",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻步兵",
+   "x": 1535,
+   "y": 1124,
+   "hex": "8,10",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻步兵.png",
+    "法国轻步兵3.png",
+    "法国轻步兵2.png",
+    "法国轻步兵1.png"
+   ]
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 350,
+   "y": 1124,
+   "hex": "8,2",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 1757,
+   "y": 1252,
+   "hex": "9,11",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国将军",
+   "x": 572,
+   "y": 1252,
+   "hex": "9,3",
+   "side": "french",
+   "level": null,
+   "pieceImage": "法国将军.png"
+  },
+  {
+   "name": "法国将军",
+   "x": 1238,
+   "y": 1124,
+   "hex": "8,8",
+   "side": "french",
+   "level": null,
+   "pieceImage": "法国将军.png"
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 1238,
+   "y": 1124,
+   "hex": "8,8",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 1831,
+   "y": 1124,
+   "hex": "8,12",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 498,
+   "y": 1124,
+   "hex": "8,3",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国将军",
+   "x": 1757,
+   "y": 1252,
+   "hex": "9,11",
+   "side": "french",
+   "level": null,
+   "pieceImage": "法国将军.png"
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 276,
+   "y": 1252,
+   "hex": "9,1",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  }
+ ],
+ "allied": [
+  {
+   "name": "西班牙线列步兵",
+   "x": 720,
+   "y": 482,
+   "hex": "3,4",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙线列步兵.png",
+    "西班牙线列步兵3.png",
+    "西班牙线列步兵2.png",
+    "西班牙线列步兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙线列步兵",
+   "x": 868,
+   "y": 482,
+   "hex": "3,5",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙线列步兵.png",
+    "西班牙线列步兵3.png",
+    "西班牙线列步兵2.png",
+    "西班牙线列步兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙线列步兵",
+   "x": 276,
+   "y": 482,
+   "hex": "3,1",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙线列步兵.png",
+    "西班牙线列步兵3.png",
+    "西班牙线列步兵2.png",
+    "西班牙线列步兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙线列步兵",
+   "x": 1016,
+   "y": 482,
+   "hex": "3,6",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙线列步兵.png",
+    "西班牙线列步兵3.png",
+    "西班牙线列步兵2.png",
+    "西班牙线列步兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙炮兵",
+   "x": 202,
+   "y": 611,
+   "hex": "4,1",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙炮兵.png",
+    "西班牙炮兵2.png",
+    "西班牙炮兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙线列步兵",
+   "x": 424,
+   "y": 482,
+   "hex": "3,2",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙线列步兵.png",
+    "西班牙线列步兵3.png",
+    "西班牙线列步兵2.png",
+    "西班牙线列步兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙掷弹兵",
+   "x": 1757,
+   "y": 482,
+   "hex": "3,11",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙掷弹兵.png",
+    "西班牙掷弹兵3.png",
+    "西班牙掷弹兵2.png",
+    "西班牙掷弹兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙将军",
+   "x": 868,
+   "y": 482,
+   "hex": "3,5",
+   "side": "allied",
+   "level": null,
+   "pieceImage": "西班牙将军.png"
+  },
+  {
+   "name": "西班牙轻步兵",
+   "x": 1016,
+   "y": 739,
+   "hex": "5,6",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙轻步兵5.png",
+    "西班牙轻步兵.png",
+    "西班牙轻步兵3.png",
+    "西班牙轻步兵2.png",
+    "西班牙轻步兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙将军",
+   "x": 202,
+   "y": 354,
+   "hex": "2,1",
+   "side": "allied",
+   "level": null,
+   "pieceImage": "西班牙将军.png"
+  },
+  {
+   "name": "西班牙轻步兵",
+   "x": 1386,
+   "y": 611,
+   "hex": "4,9",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙轻步兵5.png",
+    "西班牙轻步兵.png",
+    "西班牙轻步兵3.png",
+    "西班牙轻步兵2.png",
+    "西班牙轻步兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙民兵",
+   "x": 1238,
+   "y": 354,
+   "hex": "2,8",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙民兵.png",
+    "西班牙民兵3.png",
+    "西班牙民兵2.png",
+    "西班牙民兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙掷弹兵",
+   "x": 350,
+   "y": 354,
+   "hex": "2,2",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙掷弹兵.png",
+    "西班牙掷弹兵3.png",
+    "西班牙掷弹兵2.png",
+    "西班牙掷弹兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙线列步兵",
+   "x": 1535,
+   "y": 611,
+   "hex": "4,10",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙线列步兵.png",
+    "西班牙线列步兵3.png",
+    "西班牙线列步兵2.png",
+    "西班牙线列步兵1.png"
+   ]
+  },
+  {
+   "name": "西班牙将军",
+   "x": 1535,
+   "y": 611,
+   "hex": "4,10",
+   "side": "allied",
+   "level": null,
+   "pieceImage": "西班牙将军.png"
+  },
+  {
+   "name": "西班牙炮兵",
+   "x": 1683,
+   "y": 611,
+   "hex": "4,11",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "西班牙炮兵.png",
+    "西班牙炮兵2.png",
+    "西班牙炮兵1.png"
+   ]
+  }
+ ],
+ "other": [
+  {
+   "name": "游击队",
+   "x": 942,
+   "y": 98,
+   "hex": "0,6",
+   "side": "other",
+   "level": null,
+   "pieceImage": "guerrilla.png"
+  },
+  {
+   "name": "",
+   "x": 1090,
+   "y": 1124,
+   "hex": "8,7",
+   "side": "other",
+   "level": null,
+   "pieceImage": ";法国民兵/1\t;;",
+   "images": [
+    "法国民兵.png",
+    "法国民兵3.png",
+    "法国民兵2.png",
+    "法国民兵1.png"
+   ]
+  },
+  {
+   "name": "",
+   "x": 646,
+   "y": 1124,
+   "hex": "8,4",
+   "side": "other",
+   "level": null,
+   "pieceImage": ";法国民兵/1\t;;",
+   "images": [
+    "法国民兵.png",
+    "法国民兵3.png",
+    "法国民兵2.png",
+    "法国民兵1.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "剧本19",
+ "totalPieces": 188,
+ "units": 30,
+ "french": 14,
+ "allied": 15,
+ "other": 1,
+ "terrain": 9,
+ "terrainCounts": {
+  "森林": 5,
+  "高地": 4
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 68
+}

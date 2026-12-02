@@ -1,0 +1,24 @@
+{
+ "name": "西班牙01",
+ "totalPieces": 217,
+ "units": 38,
+ "french": 15,
+ "allied": 23,
+ "other": 0,
+ "terrain": 32,
+ "terrainCounts": {
+  "森林": 7,
+  "高地": 18,
+  "左河叉": 1,
+  "直河": 2,
+  "弯河": 3,
+  "河流源头": 1
+ },
+ "cards": 140,
+ "cardCounts": {
+  "指挥卡": 90,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 93
+}

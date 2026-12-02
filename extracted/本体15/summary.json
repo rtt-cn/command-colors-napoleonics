@@ -1,0 +1,22 @@
+{
+ "name": "本体15",
+ "totalPieces": 220,
+ "units": 47,
+ "french": 22,
+ "allied": 23,
+ "other": 2,
+ "terrain": 26,
+ "terrainCounts": {
+  "森林": 8,
+  "高地": 14,
+  "城镇": 2,
+  "有墙农场": 2
+ },
+ "cards": 140,
+ "cardCounts": {
+  "指挥卡": 90,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 104
+}

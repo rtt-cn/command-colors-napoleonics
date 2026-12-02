@@ -1,0 +1,21 @@
+{
+ "name": "剧本14",
+ "totalPieces": 204,
+ "units": 46,
+ "french": 24,
+ "allied": 22,
+ "other": 0,
+ "terrain": 9,
+ "terrainCounts": {
+  "森林": 3,
+  "城镇": 3,
+  "高地": 3
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 78
+}

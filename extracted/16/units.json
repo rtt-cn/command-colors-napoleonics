@@ -1,0 +1,272 @@
+{
+ "french": [
+  {
+   "name": "法国轻步兵",
+   "x": 1460,
+   "y": 1252,
+   "hex": "9,9",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻步兵.png",
+    "法国轻步兵3.png",
+    "法国轻步兵2.png",
+    "法国轻步兵1.png"
+   ]
+  },
+  {
+   "name": "法国将军",
+   "x": 646,
+   "y": 1124,
+   "hex": "8,4",
+   "side": "french",
+   "level": null,
+   "pieceImage": "法国将军.png"
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 1090,
+   "y": 1124,
+   "hex": "8,7",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻步兵",
+   "x": 1312,
+   "y": 1252,
+   "hex": "9,8",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻步兵.png",
+    "法国轻步兵3.png",
+    "法国轻步兵2.png",
+    "法国轻步兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻步兵",
+   "x": 646,
+   "y": 1124,
+   "hex": "8,4",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻步兵.png",
+    "法国轻步兵3.png",
+    "法国轻步兵2.png",
+    "法国轻步兵1.png"
+   ]
+  },
+  {
+   "name": "法国炮兵",
+   "x": 868,
+   "y": 1252,
+   "hex": "9,5",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国炮兵.png",
+    "法国炮兵2.png",
+    "法国炮兵1.png"
+   ]
+  },
+  {
+   "name": "法国将军",
+   "x": 1090,
+   "y": 1124,
+   "hex": "8,7",
+   "side": "french",
+   "level": null,
+   "pieceImage": "法国将军.png"
+  },
+  {
+   "name": "法国轻骑兵",
+   "x": 1757,
+   "y": 1252,
+   "hex": "9,11",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻骑兵.png",
+    "法国轻骑兵3.png",
+    "法国轻骑兵2.png",
+    "法国轻骑兵1.png"
+   ]
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 942,
+   "y": 1124,
+   "hex": "8,6",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国炮兵",
+   "x": 1164,
+   "y": 1252,
+   "hex": "9,7",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国炮兵.png",
+    "法国炮兵2.png",
+    "法国炮兵1.png"
+   ]
+  }
+ ],
+ "allied": [
+  {
+   "name": "普鲁士将军",
+   "x": 1016,
+   "y": 482,
+   "hex": "3,6",
+   "side": "allied",
+   "level": null,
+   "pieceImage": "普鲁士将军.png"
+  },
+  {
+   "name": "普鲁士骑炮兵",
+   "x": 720,
+   "y": 739,
+   "hex": "5,4",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士骑炮兵.png",
+    "普鲁士骑炮兵2.png",
+    "普鲁士骑炮兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士轻骑兵",
+   "x": 1386,
+   "y": 867,
+   "hex": "6,9",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士轻骑兵.png",
+    "普鲁士轻骑兵2.png",
+    "普鲁士轻骑兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士重骑兵",
+   "x": 276,
+   "y": 1252,
+   "hex": "9,1",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士重骑兵.png",
+    "普鲁士重骑兵2.png",
+    "普鲁士重骑兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士轻步兵",
+   "x": 1164,
+   "y": 739,
+   "hex": "5,7",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士轻步兵.png",
+    "普鲁士轻步兵3.png",
+    "普鲁士轻步兵2.png",
+    "普鲁士轻步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士线列步兵",
+   "x": 1016,
+   "y": 226,
+   "hex": "1,6",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士线列步兵.png",
+    "普鲁士线列步兵3.png",
+    "普鲁士线列步兵2.png",
+    "普鲁士线列步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士轻步兵",
+   "x": 572,
+   "y": 739,
+   "hex": "5,3",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士轻步兵.png",
+    "普鲁士轻步兵3.png",
+    "普鲁士轻步兵2.png",
+    "普鲁士轻步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士骑炮兵",
+   "x": 868,
+   "y": 226,
+   "hex": "1,5",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士骑炮兵.png",
+    "普鲁士骑炮兵2.png",
+    "普鲁士骑炮兵1.png"
+   ]
+  }
+ ],
+ "other": [
+  {
+   "name": "IronWill",
+   "x": 1090,
+   "y": 98,
+   "hex": "0,7",
+   "side": "other",
+   "level": null,
+   "pieceImage": "IronWill.png"
+  },
+  {
+   "name": "IronWill",
+   "x": 942,
+   "y": 98,
+   "hex": "0,6",
+   "side": "other",
+   "level": null,
+   "pieceImage": "IronWill.png"
+  }
+ ]
+}

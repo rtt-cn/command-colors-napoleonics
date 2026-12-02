@@ -1,0 +1,21 @@
+{
+ "name": "35",
+ "totalPieces": 213,
+ "units": 30,
+ "french": 11,
+ "allied": 18,
+ "other": 1,
+ "terrain": 35,
+ "terrainCounts": {
+  "高地": 12,
+  "崎岖高地": 13,
+  "森林": 10
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 6,
+ "stacks": 71
+}

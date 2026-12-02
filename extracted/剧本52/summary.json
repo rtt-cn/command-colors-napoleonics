@@ -1,0 +1,22 @@
+{
+ "name": "剧本52",
+ "totalPieces": 214,
+ "units": 45,
+ "french": 19,
+ "allied": 26,
+ "other": 0,
+ "terrain": 20,
+ "terrainCounts": {
+  "高地": 8,
+  "城镇": 6,
+  "教堂": 1,
+  "森林": 5
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 84
+}

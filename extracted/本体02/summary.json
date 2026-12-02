@@ -1,0 +1,21 @@
+{
+ "name": "本体02",
+ "totalPieces": 211,
+ "units": 29,
+ "french": 11,
+ "allied": 18,
+ "other": 0,
+ "terrain": 35,
+ "terrainCounts": {
+  "高地": 12,
+  "崎岖高地": 13,
+  "森林": 10
+ },
+ "cards": 140,
+ "cardCounts": {
+  "指挥卡": 90,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 88
+}

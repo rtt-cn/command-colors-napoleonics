@@ -1,0 +1,24 @@
+{
+ "name": "04",
+ "totalPieces": 202,
+ "units": 35,
+ "french": 20,
+ "allied": 15,
+ "other": 0,
+ "terrain": 18,
+ "terrainCounts": {
+  "弯桥": 1,
+  "弯河": 1,
+  "森林": 9,
+  "高地": 4,
+  "城镇": 2,
+  "教堂": 1
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 75
+}

@@ -1,0 +1,854 @@
+[
+ {
+  "name": "01",
+  "tiles": 113,
+  "setupUnits": 31,
+  "terrains": 15
+ },
+ {
+  "name": "02",
+  "tiles": 113,
+  "setupUnits": 35,
+  "terrains": 33
+ },
+ {
+  "name": "03",
+  "tiles": 113,
+  "setupUnits": 32,
+  "terrains": 24
+ },
+ {
+  "name": "04",
+  "tiles": 113,
+  "setupUnits": 35,
+  "terrains": 18
+ },
+ {
+  "name": "05",
+  "tiles": 113,
+  "setupUnits": 19,
+  "terrains": 8
+ },
+ {
+  "name": "06",
+  "tiles": 113,
+  "setupUnits": 46,
+  "terrains": 35
+ },
+ {
+  "name": "07",
+  "tiles": 113,
+  "setupUnits": 50,
+  "terrains": 39
+ },
+ {
+  "name": "08",
+  "tiles": 113,
+  "setupUnits": 50,
+  "terrains": 25
+ },
+ {
+  "name": "09",
+  "tiles": 113,
+  "setupUnits": 55,
+  "terrains": 35
+ },
+ {
+  "name": "10",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 24
+ },
+ {
+  "name": "11",
+  "tiles": 113,
+  "setupUnits": 40,
+  "terrains": 34
+ },
+ {
+  "name": "12",
+  "tiles": 113,
+  "setupUnits": 35,
+  "terrains": 26
+ },
+ {
+  "name": "13",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 20
+ },
+ {
+  "name": "14",
+  "tiles": 113,
+  "setupUnits": 48,
+  "terrains": 19
+ },
+ {
+  "name": "15",
+  "tiles": 113,
+  "setupUnits": 48,
+  "terrains": 22
+ },
+ {
+  "name": "16",
+  "tiles": 113,
+  "setupUnits": 18,
+  "terrains": 40
+ },
+ {
+  "name": "17",
+  "tiles": 113,
+  "setupUnits": 42,
+  "terrains": 32
+ },
+ {
+  "name": "18",
+  "tiles": 113,
+  "setupUnits": 29,
+  "terrains": 31
+ },
+ {
+  "name": "19",
+  "tiles": 113,
+  "setupUnits": 24,
+  "terrains": 13
+ },
+ {
+  "name": "20",
+  "tiles": 113,
+  "setupUnits": 32,
+  "terrains": 18
+ },
+ {
+  "name": "21",
+  "tiles": 113,
+  "setupUnits": 28,
+  "terrains": 20
+ },
+ {
+  "name": "22",
+  "tiles": 113,
+  "setupUnits": 28,
+  "terrains": 23
+ },
+ {
+  "name": "23",
+  "tiles": 113,
+  "setupUnits": 33,
+  "terrains": 28
+ },
+ {
+  "name": "24",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 31
+ },
+ {
+  "name": "25",
+  "tiles": 113,
+  "setupUnits": 41,
+  "terrains": 21
+ },
+ {
+  "name": "26",
+  "tiles": 113,
+  "setupUnits": 54,
+  "terrains": 28
+ },
+ {
+  "name": "27",
+  "tiles": 113,
+  "setupUnits": 31,
+  "terrains": 21
+ },
+ {
+  "name": "28",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 18
+ },
+ {
+  "name": "29",
+  "tiles": 113,
+  "setupUnits": 44,
+  "terrains": 27
+ },
+ {
+  "name": "30",
+  "tiles": 113,
+  "setupUnits": 44,
+  "terrains": 28
+ },
+ {
+  "name": "31",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 39
+ },
+ {
+  "name": "32",
+  "tiles": 113,
+  "setupUnits": 46,
+  "terrains": 31
+ },
+ {
+  "name": "33",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 31
+ },
+ {
+  "name": "34",
+  "tiles": 113,
+  "setupUnits": 27,
+  "terrains": 39
+ },
+ {
+  "name": "35",
+  "tiles": 113,
+  "setupUnits": 29,
+  "terrains": 22
+ },
+ {
+  "name": "36",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 34
+ },
+ {
+  "name": "37",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 45
+ },
+ {
+  "name": "38",
+  "tiles": 113,
+  "setupUnits": 36,
+  "terrains": 20
+ },
+ {
+  "name": "39",
+  "tiles": 113,
+  "setupUnits": 41,
+  "terrains": 36
+ },
+ {
+  "name": "40",
+  "tiles": 113,
+  "setupUnits": 37,
+  "terrains": 21
+ },
+ {
+  "name": "41",
+  "tiles": 113,
+  "setupUnits": 25,
+  "terrains": 26
+ },
+ {
+  "name": "42",
+  "tiles": 113,
+  "setupUnits": 34,
+  "terrains": 42
+ },
+ {
+  "name": "43",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 25
+ },
+ {
+  "name": "44",
+  "tiles": 113,
+  "setupUnits": 26,
+  "terrains": 20
+ },
+ {
+  "name": "45",
+  "tiles": 113,
+  "setupUnits": 45,
+  "terrains": 35
+ },
+ {
+  "name": "剧本1",
+  "tiles": 113,
+  "setupUnits": 36,
+  "terrains": 22
+ },
+ {
+  "name": "剧本10",
+  "tiles": 113,
+  "setupUnits": 33,
+  "terrains": 32
+ },
+ {
+  "name": "剧本11",
+  "tiles": 113,
+  "setupUnits": 34,
+  "terrains": 30
+ },
+ {
+  "name": "剧本12",
+  "tiles": 113,
+  "setupUnits": 33,
+  "terrains": 28
+ },
+ {
+  "name": "剧本13",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 17
+ },
+ {
+  "name": "剧本14",
+  "tiles": 113,
+  "setupUnits": 46,
+  "terrains": 9
+ },
+ {
+  "name": "剧本15",
+  "tiles": 113,
+  "setupUnits": 57,
+  "terrains": 37
+ },
+ {
+  "name": "剧本16",
+  "tiles": 113,
+  "setupUnits": 41,
+  "terrains": 40
+ },
+ {
+  "name": "剧本17",
+  "tiles": 113,
+  "setupUnits": 42,
+  "terrains": 18
+ },
+ {
+  "name": "剧本18",
+  "tiles": 113,
+  "setupUnits": 52,
+  "terrains": 24
+ },
+ {
+  "name": "剧本19",
+  "tiles": 113,
+  "setupUnits": 29,
+  "terrains": 9
+ },
+ {
+  "name": "剧本2",
+  "tiles": 113,
+  "setupUnits": 30,
+  "terrains": 26
+ },
+ {
+  "name": "剧本20",
+  "tiles": 113,
+  "setupUnits": 37,
+  "terrains": 11
+ },
+ {
+  "name": "剧本21",
+  "tiles": 113,
+  "setupUnits": 27,
+  "terrains": 22
+ },
+ {
+  "name": "剧本22",
+  "tiles": 113,
+  "setupUnits": 34,
+  "terrains": 22
+ },
+ {
+  "name": "剧本23",
+  "tiles": 113,
+  "setupUnits": 35,
+  "terrains": 42
+ },
+ {
+  "name": "剧本24",
+  "tiles": 113,
+  "setupUnits": 36,
+  "terrains": 41
+ },
+ {
+  "name": "剧本25",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 31
+ },
+ {
+  "name": "剧本26",
+  "tiles": 113,
+  "setupUnits": 31,
+  "terrains": 39
+ },
+ {
+  "name": "剧本27",
+  "tiles": 113,
+  "setupUnits": 45,
+  "terrains": 31
+ },
+ {
+  "name": "剧本28",
+  "tiles": 113,
+  "setupUnits": 33,
+  "terrains": 31
+ },
+ {
+  "name": "剧本29",
+  "tiles": 113,
+  "setupUnits": 36,
+  "terrains": 35
+ },
+ {
+  "name": "剧本3",
+  "tiles": 113,
+  "setupUnits": 36,
+  "terrains": 19
+ },
+ {
+  "name": "剧本30",
+  "tiles": 113,
+  "setupUnits": 28,
+  "terrains": 11
+ },
+ {
+  "name": "剧本31",
+  "tiles": 113,
+  "setupUnits": 44,
+  "terrains": 13
+ },
+ {
+  "name": "剧本32",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 41
+ },
+ {
+  "name": "剧本33",
+  "tiles": 113,
+  "setupUnits": 33,
+  "terrains": 22
+ },
+ {
+  "name": "剧本34",
+  "tiles": 113,
+  "setupUnits": 53,
+  "terrains": 36
+ },
+ {
+  "name": "剧本35",
+  "tiles": 113,
+  "setupUnits": 51,
+  "terrains": 13
+ },
+ {
+  "name": "剧本36",
+  "tiles": 113,
+  "setupUnits": 44,
+  "terrains": 25
+ },
+ {
+  "name": "剧本37",
+  "tiles": 113,
+  "setupUnits": 48,
+  "terrains": 38
+ },
+ {
+  "name": "剧本38",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 22
+ },
+ {
+  "name": "剧本39",
+  "tiles": 113,
+  "setupUnits": 49,
+  "terrains": 45
+ },
+ {
+  "name": "剧本4",
+  "tiles": 113,
+  "setupUnits": 21,
+  "terrains": 31
+ },
+ {
+  "name": "剧本40",
+  "tiles": 113,
+  "setupUnits": 46,
+  "terrains": 26
+ },
+ {
+  "name": "剧本41",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 24
+ },
+ {
+  "name": "剧本42",
+  "tiles": 113,
+  "setupUnits": 25,
+  "terrains": 15
+ },
+ {
+  "name": "剧本44",
+  "tiles": 113,
+  "setupUnits": 34,
+  "terrains": 46
+ },
+ {
+  "name": "剧本45",
+  "tiles": 113,
+  "setupUnits": 45,
+  "terrains": 21
+ },
+ {
+  "name": "剧本46",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 35
+ },
+ {
+  "name": "剧本47",
+  "tiles": 113,
+  "setupUnits": 40,
+  "terrains": 21
+ },
+ {
+  "name": "剧本48",
+  "tiles": 113,
+  "setupUnits": 41,
+  "terrains": 22
+ },
+ {
+  "name": "剧本49",
+  "tiles": 113,
+  "setupUnits": 41,
+  "terrains": 25
+ },
+ {
+  "name": "剧本5",
+  "tiles": 113,
+  "setupUnits": 50,
+  "terrains": 22
+ },
+ {
+  "name": "剧本50",
+  "tiles": 113,
+  "setupUnits": 52,
+  "terrains": 18
+ },
+ {
+  "name": "剧本52",
+  "tiles": 113,
+  "setupUnits": 45,
+  "terrains": 19
+ },
+ {
+  "name": "剧本53",
+  "tiles": 113,
+  "setupUnits": 31,
+  "terrains": 33
+ },
+ {
+  "name": "剧本54",
+  "tiles": 113,
+  "setupUnits": 45,
+  "terrains": 24
+ },
+ {
+  "name": "剧本55",
+  "tiles": 113,
+  "setupUnits": 45,
+  "terrains": 25
+ },
+ {
+  "name": "剧本56",
+  "tiles": 113,
+  "setupUnits": 47,
+  "terrains": 34
+ },
+ {
+  "name": "剧本57",
+  "tiles": 113,
+  "setupUnits": 46,
+  "terrains": 19
+ },
+ {
+  "name": "剧本58",
+  "tiles": 113,
+  "setupUnits": 25,
+  "terrains": 13
+ },
+ {
+  "name": "剧本59",
+  "tiles": 113,
+  "setupUnits": 35,
+  "terrains": 24
+ },
+ {
+  "name": "剧本6",
+  "tiles": 113,
+  "setupUnits": 41,
+  "terrains": 19
+ },
+ {
+  "name": "剧本60",
+  "tiles": 113,
+  "setupUnits": 41,
+  "terrains": 31
+ },
+ {
+  "name": "剧本61",
+  "tiles": 113,
+  "setupUnits": 42,
+  "terrains": 19
+ },
+ {
+  "name": "剧本62",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 27
+ },
+ {
+  "name": "剧本63",
+  "tiles": 113,
+  "setupUnits": 43,
+  "terrains": 27
+ },
+ {
+  "name": "剧本64",
+  "tiles": 113,
+  "setupUnits": 33,
+  "terrains": 39
+ },
+ {
+  "name": "剧本65",
+  "tiles": 113,
+  "setupUnits": 46,
+  "terrains": 18
+ },
+ {
+  "name": "剧本66",
+  "tiles": 113,
+  "setupUnits": 42,
+  "terrains": 13
+ },
+ {
+  "name": "剧本67",
+  "tiles": 113,
+  "setupUnits": 40,
+  "terrains": 20
+ },
+ {
+  "name": "剧本68",
+  "tiles": 113,
+  "setupUnits": 43,
+  "terrains": 36
+ },
+ {
+  "name": "剧本69",
+  "tiles": 113,
+  "setupUnits": 60,
+  "terrains": 36
+ },
+ {
+  "name": "剧本7",
+  "tiles": 113,
+  "setupUnits": 28,
+  "terrains": 29
+ },
+ {
+  "name": "剧本70",
+  "tiles": 113,
+  "setupUnits": 47,
+  "terrains": 23
+ },
+ {
+  "name": "剧本71",
+  "tiles": 113,
+  "setupUnits": 42,
+  "terrains": 33
+ },
+ {
+  "name": "剧本72",
+  "tiles": 113,
+  "setupUnits": 46,
+  "terrains": 23
+ },
+ {
+  "name": "剧本73",
+  "tiles": 113,
+  "setupUnits": 42,
+  "terrains": 29
+ },
+ {
+  "name": "剧本8",
+  "tiles": 113,
+  "setupUnits": 49,
+  "terrains": 20
+ },
+ {
+  "name": "剧本9",
+  "tiles": 113,
+  "setupUnits": 41,
+  "terrains": 16
+ },
+ {
+  "name": "埃斯皮诺萨",
+  "tiles": 113,
+  "setupUnits": 40,
+  "terrains": 36
+ },
+ {
+  "name": "布尔戈斯",
+  "tiles": 113,
+  "setupUnits": 36,
+  "terrains": 20
+ },
+ {
+  "name": "普鲁士01",
+  "tiles": 113,
+  "setupUnits": 36,
+  "terrains": 25
+ },
+ {
+  "name": "普鲁士02",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 20
+ },
+ {
+  "name": "普鲁士03",
+  "tiles": 113,
+  "setupUnits": 48,
+  "terrains": 19
+ },
+ {
+  "name": "普鲁士04",
+  "tiles": 113,
+  "setupUnits": 48,
+  "terrains": 21
+ },
+ {
+  "name": "普鲁士18",
+  "tiles": 113,
+  "setupUnits": 53,
+  "terrains": 36
+ },
+ {
+  "name": "本体01",
+  "tiles": 113,
+  "setupUnits": 28,
+  "terrains": 39
+ },
+ {
+  "name": "本体02",
+  "tiles": 113,
+  "setupUnits": 29,
+  "terrains": 22
+ },
+ {
+  "name": "本体03",
+  "tiles": 113,
+  "setupUnits": 39,
+  "terrains": 34
+ },
+ {
+  "name": "本体04",
+  "tiles": 113,
+  "setupUnits": 33,
+  "terrains": 44
+ },
+ {
+  "name": "本体05",
+  "tiles": 113,
+  "setupUnits": 40,
+  "terrains": 40
+ },
+ {
+  "name": "本体06",
+  "tiles": 113,
+  "setupUnits": 35,
+  "terrains": 22
+ },
+ {
+  "name": "本体07",
+  "tiles": 113,
+  "setupUnits": 35,
+  "terrains": 42
+ },
+ {
+  "name": "本体08",
+  "tiles": 113,
+  "setupUnits": 36,
+  "terrains": 42
+ },
+ {
+  "name": "本体09",
+  "tiles": 113,
+  "setupUnits": 30,
+  "terrains": 38
+ },
+ {
+  "name": "本体10",
+  "tiles": 113,
+  "setupUnits": 33,
+  "terrains": 31
+ },
+ {
+  "name": "本体11",
+  "tiles": 113,
+  "setupUnits": 36,
+  "terrains": 35
+ },
+ {
+  "name": "本体12",
+  "tiles": 113,
+  "setupUnits": 28,
+  "terrains": 11
+ },
+ {
+  "name": "本体13",
+  "tiles": 113,
+  "setupUnits": 33,
+  "terrains": 39
+ },
+ {
+  "name": "本体14",
+  "tiles": 113,
+  "setupUnits": 43,
+  "terrains": 36
+ },
+ {
+  "name": "本体15",
+  "tiles": 113,
+  "setupUnits": 46,
+  "terrains": 24
+ },
+ {
+  "name": "索莫西拉",
+  "tiles": 113,
+  "setupUnits": 37,
+  "terrains": 21
+ },
+ {
+  "name": "耶拿",
+  "tiles": 113,
+  "setupUnits": 48,
+  "terrains": 19
+ },
+ {
+  "name": "西班牙01",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 32
+ },
+ {
+  "name": "西班牙02",
+  "tiles": 113,
+  "setupUnits": 38,
+  "terrains": 44
+ }
+]

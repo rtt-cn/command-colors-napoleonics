@@ -1,0 +1,1003 @@
+[
+ {
+  "name": "步兵先手战斗",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "骑兵前进2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "前进",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "补给短缺1",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "右线突击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "步兵激励军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "坚守军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "步兵前进军官",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "步兵训练2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "marsh_Elan(2)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_TakeCommandCenter(1)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中路试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "骑兵前进2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "中线突击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "军官重组3",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "右线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_FireAndHold(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中路试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_CounterAttack(2)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_BayonetCharge(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_Rally(2)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "前进",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右翼侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右翼试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "步兵近战军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "轻步兵突袭2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "步兵射击军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "呼叫预备队2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "marsh_Leadership(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右翼试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_TakeCommandAny(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_Rally(2)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_Leadership(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_BayonetCharge(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "步兵训练2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "marsh_ForceMarch(4)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线突击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "突破方阵2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "左移侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_ForceMarch(4)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中路侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "炮兵部署2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "环孔建筑1",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "骑兵军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "呼叫预备队2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "反击战术2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "左线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_CavalryCharge(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中线突击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "侧翼攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "骑兵军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "军官激活3",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "军官激活3",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "中线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "协同进攻",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "军官撤退",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "步兵激励军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "marsh_ColdSteel(1)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "军官重组3",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "战场烟幕1",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "marsh_ForceMarch(4)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_FireAndHold(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "炮兵战术2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "突破方阵2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "左线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_TakeCommandLeft(1)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "炮兵部署2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "marsh_BayonetCharge(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "步兵射击军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "仓促方阵1",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "marsh_Bombard(2)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "协同进攻",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "IronWill",
+  "x": 2128,
+  "y": 374,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_ForceMarch(4)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_Leadership(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_CounterAttack(2)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "反冲锋2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "步兵前进军官",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "中路试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "坚守军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "IronWill",
+  "x": 2216,
+  "y": 336,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_FireAndHold(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "反冲锋2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "中线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线突击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右线突击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "IronWill",
+  "x": 2130,
+  "y": 288,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_TakeCommandAny(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_CavalryCharge(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "侧翼攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "反击战术2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "marsh_CavalryCharge(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右翼试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "军官撤退",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "左移侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "右翼试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_TakeCommandAny(3)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "步兵先手战斗",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "右翼侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "军官激活3",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "marsh_TakeCommandRight(1)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "霰弹炮2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "左线试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中线突击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "轻步兵突袭2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "霰弹炮2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "卓越战术2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "工兵1",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "右翼试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_Elan(2)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "先手战斗1",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "中路试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中路试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "marsh_Bombard(2)",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中线攻击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "左线突击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中路试探",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "炮兵战术2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "步兵近战军官2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "右线突击",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "中路侦察",
+  "x": 2124,
+  "y": 578,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "军官重组3",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "卓越战术2",
+  "x": 2121,
+  "y": 932,
+  "hex": null,
+  "zone": "战术卡"
+ },
+ {
+  "name": "反法旗帜数",
+  "x": 2267,
+  "y": 766,
+  "hex": null,
+  "zone": "指挥卡"
+ },
+ {
+  "name": "法军旗帜数",
+  "x": 2135,
+  "y": 766,
+  "hex": null,
+  "zone": "指挥卡"
+ }
+]

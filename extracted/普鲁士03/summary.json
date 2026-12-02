@@ -1,0 +1,21 @@
+{
+ "name": "普鲁士03",
+ "totalPieces": 217,
+ "units": 48,
+ "french": 26,
+ "allied": 22,
+ "other": 0,
+ "terrain": 19,
+ "terrainCounts": {
+  "森林": 13,
+  "高地": 2,
+  "城镇": 4
+ },
+ "cards": 143,
+ "cardCounts": {
+  "指挥卡": 93,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 111
+}

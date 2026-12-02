@@ -1,0 +1,22 @@
+{
+ "name": "普鲁士02",
+ "totalPieces": 208,
+ "units": 38,
+ "french": 21,
+ "allied": 17,
+ "other": 0,
+ "terrain": 20,
+ "terrainCounts": {
+  "高地": 6,
+  "森林": 8,
+  "城镇": 5,
+  "教堂": 1
+ },
+ "cards": 143,
+ "cardCounts": {
+  "指挥卡": 93,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 100
+}

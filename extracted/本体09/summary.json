@@ -1,0 +1,24 @@
+{
+ "name": "本体09",
+ "totalPieces": 215,
+ "units": 30,
+ "french": 14,
+ "allied": 16,
+ "other": 0,
+ "terrain": 38,
+ "terrainCounts": {
+  "高地": 16,
+  "弯河": 3,
+  "直河": 7,
+  "直桥": 1,
+  "森林": 9,
+  "城镇": 2
+ },
+ "cards": 140,
+ "cardCounts": {
+  "指挥卡": 90,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 84
+}

@@ -1,0 +1,23 @@
+{
+ "name": "西班牙02",
+ "totalPieces": 229,
+ "units": 38,
+ "french": 19,
+ "allied": 19,
+ "other": 0,
+ "terrain": 44,
+ "terrainCounts": {
+  "高地": 29,
+  "森林": 5,
+  "直河": 4,
+  "弯河": 5,
+  "弯桥": 1
+ },
+ "cards": 140,
+ "cardCounts": {
+  "指挥卡": 90,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 94
+}

@@ -1,0 +1,25 @@
+{
+ "name": "本体04",
+ "totalPieces": 224,
+ "units": 33,
+ "french": 18,
+ "allied": 14,
+ "other": 1,
+ "terrain": 44,
+ "terrainCounts": {
+  "城镇": 4,
+  "森林": 5,
+  "高地": 18,
+  "直河": 9,
+  "河流源头": 2,
+  "弯河": 5,
+  "右河叉": 1
+ },
+ "cards": 140,
+ "cardCounts": {
+  "指挥卡": 90,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 88
+}

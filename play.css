@@ -1,0 +1,562 @@
+/* ============================================================
+ * 《指挥与军旗：拿破仑》样式
+ * ============================================================ */
+
+main {
+	background: #000;
+}
+
+#mapwrap {
+	background: #000;
+}
+
+#map svg {
+	display: block;
+	margin: 0 auto;
+	user-select: none;
+}
+
+#map svg image {
+	pointer-events: none;
+}
+
+.placeholder {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #8a8374;
+	font-size: 18px;
+	letter-spacing: 2px;
+	user-select: none;
+}
+
+/* ============================================================
+ * CCN 悬浮手牌栏（屏幕底部居中，不占布局）
+ * ============================================================ */
+#ccn_bar {
+	position: fixed;
+	bottom: 10px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 500;
+	max-width: 94vw;
+	box-sizing: border-box;
+	background: rgba(18, 20, 16, 0.88);
+	border: 1px solid #4c4a3a;
+	border-radius: 10px;
+	padding: 6px 12px 8px;
+	box-shadow: 0 4px 18px rgba(0,0,0,.6);
+	backdrop-filter: blur(4px);
+	cursor: grab;
+	user-select: none;
+	-webkit-user-select: none;
+}
+#ccn_bar.dragging { cursor: grabbing; }
+
+#ccn_status {
+	color: #e8c56a;
+	font-size: 12px;
+	font-weight: bold;
+	margin-bottom: 4px;
+	min-height: 16px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	max-width: 90vw;
+	box-sizing: border-box;
+}
+
+#ccn_hand {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 6px;
+	align-items: flex-end;
+	box-sizing: border-box;
+}
+
+.ccn_card_img {
+	width: 84px;
+	height: 120px;
+	object-fit: contain;
+	border-radius: 6px;
+	border: 1px solid #8a8274;
+	box-shadow: 0 2px 4px rgba(0,0,0,.5);
+	cursor: pointer;
+	background: #2a2a2a;
+}
+
+/* 图片加载失败时显示卡名文字 */
+.ccn_card_img.ccn_card_fallback {
+	background: #333a4a;
+	color: #dfe7f5;
+	font-size: 12px;
+	line-height: 1.3;
+	padding: 4px;
+	word-break: break-all;
+	display: flex;
+	align-items: center;
+	text-align: center;
+	white-space: pre-line;
+}
+
+.ccn_card_img.ccn_card_dim {
+	opacity: .5;
+	cursor: default;
+}
+
+/* 战斗记录召回按钮（右下角常驻，关闭战斗结果后仍可重新查看） */
+#ccn_view_combat {
+	position: fixed;
+	right: 18px;
+	bottom: 18px;
+	z-index: 710;
+	padding: 8px 14px;
+	border: 1px solid #8f8668;
+	border-radius: 8px;
+	background: rgba(30, 34, 26, 0.88);
+	color: #ffd75e;
+	font-size: 13px;
+	cursor: pointer;
+	display: none;
+}
+#ccn_view_combat:hover { background: rgba(52, 58, 40, 0.92); }
+#ccn_view_combat:focus-visible { outline: 2px solid #ffd75e; outline-offset: 2px; }
+
+/* 悬停放大预览（tooltip 式，卡片本身不动 → 无闪烁） */
+#ccn_cardtip {
+	position: fixed;
+	bottom: 160px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 700;
+	pointer-events: none;
+	display: none;
+	width: 280px;
+	height: 392px;   /* 固定尺寸：图片加载前后大小不变 */
+}
+#ccn_cardtip img {
+	width: 280px;
+	height: 392px;
+	object-fit: contain;
+	border-radius: 12px;
+	border: 1px solid #8a8274;
+	box-shadow: 0 12px 34px rgba(0,0,0,.85);
+	background: #222;
+}
+#ccn_cardtip .tip-empty {
+	width: 280px;
+	height: 392px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #8a8374;
+	font-size: 16px;
+	background: rgba(18, 20, 16, 0.9);
+	border-radius: 12px;
+	border: 1px solid #8a8274;
+	box-sizing: border-box;
+	text-align: center;
+	padding: 10px;
+}
+/* 日志中的卡名：hover 显示卡图；按阵营柔和配色（法军=蓝、反法联军=红），非阵营行用柔和的暖褐 */
+.ccn_log_card {
+	color: #a18a5d;
+	cursor: pointer;
+	text-decoration: underline dotted;
+}
+.ccn_log_card:hover { color: #c2ab75; }
+/* 法军打出的牌 → 柔和蓝；反法(联军)打出的牌 → 柔和红 */
+#log .ccn-log-line.fr .ccn_log_card { color: #4a7cc4; }
+#log .ccn-log-line.fr .ccn_log_card:hover { color: #6f9adf; }
+#log .ccn-log-line.co .ccn_log_card { color: #cf5f4f; }
+#log .ccn-log-line.co .ccn_log_card:hover { color: #e07a68; }
+/* 日志美化：普通行 / 战斗块（一次攻击=一节卡片） */
+#log .ccn-log-line {
+	padding: 2px 0;
+	line-height: 1.45;
+}
+#log .ccn-log-combat {
+	background: rgba(255, 255, 255, 0.05);
+	border: 1px solid rgba(200, 160, 90, 0.25);
+	border-left: 3px solid #c8a05a;
+	border-radius: 6px;
+	padding: 6px 8px;
+	margin: 4px 0 6px;
+	line-height: 1.5;
+	box-shadow: 0 2px 6px rgba(0,0,0,.25);
+}
+#log .ccn-log-combat br + * { }  /* 保持多行可读 */
+
+/* 悬浮栏拖动中 */
+#ccn_bar.dragging {
+	cursor: grabbing !important;
+	box-shadow: 0 14px 40px rgba(0,0,0,.6);
+	user-select: none;
+}
+
+/* ---------- 战斗骰子浮层 ---------- */
+#ccn_combat {
+	position: fixed;
+	top: 12%;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 650;
+	pointer-events: none;
+}
+.ccn-combat-box {
+	position: relative;
+	background: rgba(24, 22, 16, 0.92);
+	border: 1px solid #8a8274;
+	border-radius: 12px;
+	padding: 10px 18px 12px;
+	box-shadow: 0 10px 34px rgba(0,0,0,.7);
+	backdrop-filter: blur(4px);
+	text-align: center;
+	animation: ccnDiceIn .28s ease-out;
+	max-width: min(90vw, 560px);
+}
+@keyframes ccnDiceIn {
+	from { opacity: 0; transform: translateY(-10px) scale(.92); }
+	to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+.ccn-combat-close {
+	position: absolute;
+	top: 4px;
+	right: 6px;
+	border: none;
+	background: transparent;
+	color: #b8ad9a;
+	font-size: 15px;
+	line-height: 1;
+	cursor: pointer;
+	padding: 4px 6px;
+	border-radius: 6px;
+}
+.ccn-combat-close:hover { color: #fff; background: rgba(255,255,255,.12); }
+.ccn-combat-title {
+	color: #f0d9a0;
+	font-size: 13px;
+	font-weight: bold;
+	margin: 8px 0 5px;
+	white-space: nowrap;
+}
+.ccn-combat-box > .ccn-combat-title:first-of-type { margin-top: 2px; }
+.ccn-combat-tag {
+	display: inline-block;
+	margin-left: 6px;
+	font-size: 11px;
+	font-weight: normal;
+	color: #cbd4e0;
+	background: rgba(255,255,255,.08);
+	border-radius: 8px;
+	padding: 1px 8px;
+	vertical-align: 1px;
+}
+/* 多段战斗（攻击/反击/推进等）分隔线 */
+.ccn-combat-title + .ccn-dice-row + .ccn-combat-result + .ccn-combat-title {
+	border-top: 1px dashed rgba(255,255,255,.15);
+	padding-top: 8px;
+}
+.ccn-dice-row {
+	display: flex;
+	justify-content: center;
+	gap: 5px;
+}
+.ccn-die {
+	filter: drop-shadow(0 2px 3px rgba(0,0,0,.5));
+}
+.ccn-combat-result {
+	color: #dfe7f5;
+	font-size: 13px;
+	font-weight: bold;
+	margin-top: 6px;
+	white-space: nowrap;
+}
+
+/* 高亮（范围提示蒙布：绘制在点击层，天然位于分区幕布之上） */
+/* 移动可达格 */
+#map svg polygon.ccn-move { fill: rgba(80, 200, 90, 0.30); stroke: #5fd85f; stroke-width: 2; }
+#map svg polygon.ccn-attack { fill: rgba(220, 70, 70, 0.30); stroke: #ff8080; stroke-width: 2; }
+/* 攻击范围：近战红区（相邻）/ 射击橙区（当前规则下合法的视线范围）——蒙布式半透明提示 */
+#map svg polygon.ccn-range-melee { fill: rgba(220, 60, 60, 0.16); stroke: #ff4040; stroke-width: 1.6; stroke-dasharray: 5 3; }
+#map svg polygon.ccn-range-fire { fill: rgba(255, 150, 40, 0.16); stroke: #ff9a30; stroke-width: 1.4; stroke-dasharray: 3 3; }
+/* 真实可点击目标必须定义在范围之后：同格时保留粗红/橙边框而非淡色范围 */
+#map svg polygon.ccn-attack-melee { fill: rgba(220, 60, 60, 0.34); stroke: #ff5050; stroke-width: 2.5; }   /* 近战目标：红实线 */
+#map svg polygon.ccn-attack-fire { fill: rgba(255, 150, 60, 0.30); stroke: #ffa030; stroke-width: 2.5; stroke-dasharray: 6 4; }  /* 射击目标：橙虚线 */
+#map svg polygon.ccn-target { fill: rgba(230, 200, 80, 0.30); stroke: #ffd75e; stroke-width: 2; }
+#actions button.ccn-attack-mode.active { background: #8f2d24; border-color: #ffd75e; color: #fff; font-weight: bold; }
+#actions button.ccn-attack-mode:focus-visible { outline: 2px solid #ffd75e; outline-offset: 2px; }
+/* 可攻击算子：金色脉冲圈（战斗阶段可点击切换） */
+@keyframes ccn-attackable-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+#map svg circle.ccn-attackable-ring { animation: ccn-attackable-pulse 1.2s ease-in-out infinite; }
+/* 左中右翼分区高亮（顶部按钮切换显示）：三个翼用完全不同色系——左=蓝、中=金黄、右=红，
+   交界处（左∩中 / 中∩右）用渐变色过渡，明确区分而非接近 */
+#map svg polygon.ccn-zone-left { fill: rgba(49, 110, 232, 0.28); stroke: #3168e8; stroke-width: 1; }
+#map svg polygon.ccn-zone-center { fill: rgba(235, 175, 45, 0.28); stroke: #e8b13a; stroke-width: 1; }
+#map svg polygon.ccn-zone-right { fill: rgba(230, 62, 52, 0.28); stroke: #e64a38; stroke-width: 1; }
+#map svg polygon.ccn-zone-left_center { fill: rgba(46, 166, 150, 0.30); stroke: #2ea696; stroke-width: 1; }
+#map svg polygon.ccn-zone-center_right { fill: rgba(232, 136, 40, 0.30); stroke: #e8882a; stroke-width: 1; }
+/* 顶部栏切换按钮：激活态高亮 */
+#toolbar button.active { background: #ffd75e; border-radius: 4px; }
+/* 国家面板 / 地形效果 查看覆盖层 */
+.ccn-panels-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(10, 10, 8, 0.88);
+	z-index: 200;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+}
+.ccn-panels-box {
+	position: relative;
+	background: #1c1a14;
+	border: 1px solid #8a8274;
+	border-radius: 10px;
+	box-shadow: 0 12px 40px rgba(0,0,0,.8);
+	max-width: min(96vw, 1400px);
+	max-height: 92vh;
+	overflow: auto;
+	padding: 44px 16px 16px;
+}
+.ccn-panels-close {
+	position: sticky;
+	top: 0;
+	float: right;
+	margin: -36px 0 8px;
+	border: 1px solid #8a8274;
+	background: #2c2920;
+	color: #f0d9a0;
+	font-size: 13px;
+	border-radius: 6px;
+	padding: 5px 14px;
+	cursor: pointer;
+	z-index: 5;
+}
+.ccn-panels-close:hover { background: #4a4434; }
+.ccn-panels-box .ccn-panel-item {
+	margin-bottom: 18px;
+	text-align: center;
+}
+.ccn-panel-name {
+	color: #ffd75e;
+	font-size: 15px;
+	font-weight: bold;
+	margin-bottom: 6px;
+}
+/* 国家切换栏 */
+.ccn-panel-tabs {
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+	flex-wrap: wrap;
+	margin-bottom: 14px;
+}
+.ccn-panel-tab {
+	border: 1px solid #8a8274;
+	background: #2c2920;
+	color: #e0d8c6;
+	font-size: 14px;
+	border-radius: 6px;
+	padding: 6px 18px;
+	cursor: pointer;
+}
+.ccn-panel-tab:hover { background: #4a4434; }
+.ccn-panel-tab.active { background: #ffd75e; color: #1c1a14; font-weight: bold; border-color: #ffd75e; }
+.ccn-panels-box img {
+	max-width: 100%;
+	max-height: 78vh;
+	border-radius: 6px;
+	border: 1px solid rgba(255,255,255,.12);
+}
+.ccn-panel-terrain img { max-height: 88vh; }
+/* 方阵记录轨面板（上面栏）：其父容器需有定位，否则 absolute 会落到视口外 */
+#toolbar { position: relative; }
+/* #toolbar 有了定位后，公共菜单的 max-height: calc(100% - 44px) 会以 44px 高的工具栏为包含块，
+   解析为 0 导致齿轮下拉菜单被裁成不可见；改为按视口高度限制 */
+header details menu { max-height: calc(100dvh - 44px); }
+.square-track-panel {
+	position: absolute;
+	top: 100%;
+	right: 8px;
+	background: rgba(24, 22, 16, 0.95);
+	border: 1px solid #c8a05a;
+	border-radius: 8px;
+	padding: 8px 12px;
+	font-size: 12px;
+	color: #e8e0cf;
+	box-shadow: 0 6px 18px rgba(0,0,0,.5);
+	white-space: nowrap;
+	z-index: 50;
+}
+.square-track-panel .st-title { font-weight: bold; color: #ffd75e; margin-right: 10px; }
+.square-track-panel .st-fr { margin-right: 10px; color: #7fb2ff; }
+.square-track-panel .st-co { margin-right: 10px; color: #ff9a7a; }
+.square-track-panel .st-note { color: #b8ad9a; }
+/* 移动阶段点击激活算子：选中格高亮 */
+#map svg polygon.ccn-selected { stroke: #ffd75e; stroke-width: 3; }
+/* 格子的 hover 反馈（不改 fill，避免覆盖移动/攻击高亮） */
+#map svg polygon { cursor: pointer; }
+#map svg polygon:hover { stroke: #fff; stroke-width: 1.5; }
+/* 算子 hover 反馈（对算子图和兜底圆都生效） */
+#map svg g[data-unit] { cursor: pointer; }
+#map svg g[data-unit]:hover image,
+#map svg g[data-unit]:hover circle { filter: brightness(1.2) drop-shadow(0 0 5px rgba(255, 215, 94, 0.9)); }
+/* 同名单位带参按钮（选择军官 / 解除方阵）hover·focus 时高亮棋盘上对应的算子：
+   按钮文字里已附坐标，但坐标不等于「哪个算子」，故再给一个可视联动 */
+#map svg g[data-unit].ccn-unit-pick image,
+#map svg g[data-unit].ccn-unit-pick circle { filter: brightness(1.45) drop-shadow(0 0 9px rgba(255, 215, 94, 1)); }
+
+/* ============================================================
+ * 侧边栏：行动方色带 / 旗帜统计 / 战斗记录 / 日志美化
+ * ============================================================ */
+/* 侧边栏文字可选中复制：全局 user-select:none 会连日志/战斗记录一起禁掉，
+   这里对侧边栏整体放开（地图与手牌区仍保持不可选中，避免拖动误选） */
+aside, aside * { user-select: text; -webkit-user-select: text; }
+/* 上边栏：按行动方整条覆盖着色（参考 POG：header.your_turn 整条背景）；侧边栏保持白色 */
+body.ccn-french-turn header { background-color: #b8cdf0; }
+body.ccn-coalition-turn header { background-color: #eabfb8; }
+/* 角色面板按阵营着色（法国=蓝、反法=红），行动方一侧加深强调；侧边栏其余保持白色 */
+#role_French { background-color: #d7e3f8; }
+#role_Coalition { background-color: #f6d8d2; }
+body.ccn-french-turn #role_French { background-color: #a8c2ee; }
+body.ccn-coalition-turn #role_Coalition { background-color: #e8ada2; }
+
+/* 侧边栏常驻旗帜统计 */
+.ccn-flags {
+	padding: 4px 8px;
+	font-size: 13px;
+	line-height: 1.5;
+	border-bottom: 1px solid #9998;
+	background: #ffffff;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.ccn-flags .fl-fr { color: #1c4a9c; font-weight: bold; }
+.ccn-flags .fl-co { color: #b03a2e; font-weight: bold; }
+.ccn-flags .fl-target { color: #7a735f; }
+
+/* 侧边栏：最近一次近战/射击记录（右下角按钮的合并版，常驻显示） */
+.ccn-combatlog {
+	padding: 4px 8px 6px;
+	font-size: 12px;
+	line-height: 1.5;
+	border-bottom: 1px solid #9998;
+	background: #ffffff;
+	max-height: 140px;
+	overflow-y: auto;
+}
+.ccn-combatlog .cl-title { font-weight: bold; color: #5a4631; }
+.ccn-combatlog .cl-line { padding: 1px 0; }
+.ccn-combatlog .cl-dice { display: flex; flex-wrap: wrap; gap: 3px; margin: 2px 0; }
+.ccn-combatlog .cl-empty { color: #999; font-style: italic; }
+
+/* 日志美化：回合标题 = 简单的纯色色带（不渐变）；双方行动色 / 战斗块/行动行 */
+#log .ccn-log-turn {
+	text-align: center;
+	font-weight: bold;
+	font-size: 12px;
+	color: #f5efdd;
+	background: #5a5444;
+	padding: 3px 4px;
+	margin: 4px 0;
+	letter-spacing: 1px;
+}
+#log .ccn-log-turn.fr { background: #3f6bb0; color: #edf3ff; }
+#log .ccn-log-turn.co { background: #b04f43; color: #ffece8; }
+/* 行动行：按方着色（法国=蓝虚线左条、反法=红虚线左条） */
+#log .ccn-log-line.fr { border-left: 3px solid rgba(43, 90, 168, 0.55); padding-left: 5px; }
+#log .ccn-log-line.co { border-left: 3px solid rgba(176, 58, 46, 0.55); padding-left: 5px; }
+
+/* 日志内的骰子：与战斗记录/弹窗同一套 SVG 样式，缩小内联 */
+#log .ccn-log-dice { display: inline-flex; gap: 2px; vertical-align: middle; margin-left: 3px; }
+#log .ccn-log-dice svg { width: 25px; height: 25px; }
+#log .ccn-log-combat .ccn-log-dice svg { width: 28px; height: 28px; }
+
+/* ============================================================
+ * 双方可见的操作格高亮（view.highlights）
+ * 优先级：范围 < 移动 < 候选/已激活 < 特殊操作 < 真目标 < 推进/奖励 < 当前操作格
+ * 同类规则先后顺序即优先级（均在点击层多边形上，等特异性，后写的覆盖）
+ * ============================================================ */
+/* 已激活单位格：浅金黄 */
+#map svg polygon.ccn-hl-act { fill: rgba(255, 200, 80, 0.20); stroke: #ffcf5e; stroke-width: 1.5; stroke-dasharray: 4 3; }
+/* 可激活候选格：浅蓝 */
+#map svg polygon.ccn-hl-cand { fill: rgba(70, 150, 255, 0.26); stroke: #5aa0ff; stroke-width: 1.5; }
+/* 特殊操作：可结阵步兵=紫 / 可主动撤退骑兵=青 / 存活军官=淡蓝 */
+#map svg polygon.ccn-hl-square { fill: rgba(150, 90, 210, 0.32); stroke: #a06ae0; stroke-width: 2; }
+#map svg polygon.ccn-hl-cav { fill: rgba(60, 200, 220, 0.32); stroke: #3fc8dc; stroke-width: 2; }
+#map svg polygon.ccn-hl-off { fill: rgba(140, 170, 255, 0.30); stroke: #8fa8ff; stroke-width: 1.6; stroke-dasharray: 3 3; }
+/* 当前操作单位格（移动中/选中攻击者）：亮金脉冲，位于最上层 */
+@keyframes ccn-hl-cur-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+#map svg polygon.ccn-hl-cur {
+	fill: rgba(255, 210, 80, 0.32);
+	stroke: #ffd75e;
+	stroke-width: 3;
+	animation: ccn-hl-cur-pulse 1s ease-in-out infinite;
+}
+/* 最近被攻击/被反击的落点格：醒目红色脉冲（防御方清晰看到自己哪个地块被打了） */
+@keyframes ccn-hl-attacked-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+#map svg polygon.ccn-hl-attacked {
+	fill: rgba(230, 55, 45, 0.38);
+	stroke: #ff4a3a;
+	stroke-width: 3;
+	animation: ccn-hl-attacked-pulse 0.9s ease-in-out infinite;
+}
+
+/* ============================================================
+ * 移动端适配（仅检测到移动设备时：body.ccn-mobile）
+ * ============================================================ */
+/* 侧边栏开关复用框架自带的日志按钮，不新增按钮 */
+/* 手牌面板：全宽贴底、卡片缩小、单行横向滑动（避免多行手牌占掉半屏地图） */
+body.ccn-mobile #ccn_bar {
+	left: 4px;
+	right: 4px;
+	bottom: 4px;
+	transform: none;
+	max-width: none;
+	padding: 5px 8px 7px;
+	cursor: default;   /* 移动端禁用整栏拖动（JS 不绑定），恢复默认指针 */
+}
+body.ccn-mobile #ccn_status { font-size: 11px; max-width: 100%; }
+body.ccn-mobile #ccn_hand {
+	flex-wrap: nowrap;
+	overflow-x: auto;
+	overflow-y: hidden;
+	-webkit-overflow-scrolling: touch;
+	justify-content: flex-start;
+	scrollbar-width: none;
+	padding-bottom: 2px;
+	touch-action: pan-x;                 /* 手牌区只响应横向滑动，交给原生滚动 */
+	overscroll-behavior-x: contain;      /* 滑到头不带动页面 */
+}
+body.ccn-mobile #ccn_hand::-webkit-scrollbar { display: none; }
+body.ccn-mobile .ccn_card_img {
+	width: 58px;
+	height: 84px;
+	flex: 0 0 auto;   /* 横滑条内不被压缩 */
+	-webkit-touch-callout: none;   /* 长按不弹系统图片菜单（会打断长按预览） */
+	-webkit-user-drag: none;
+	user-select: none;
+	-webkit-user-select: none;
+	touch-action: pan-x;
+}
+/* 长按卡牌放大预览：更大、贴近手牌上方 */
+body.ccn-mobile #ccn_cardtip {
+	bottom: 108px;
+	width: 240px;
+	height: 336px;
+}
+body.ccn-mobile #ccn_cardtip img { width: 240px; height: 336px; }
+body.ccn-mobile #ccn_cardtip .tip-empty { width: 240px; height: 336px; font-size: 14px; }
+/* 工具栏：压缩图标保证多个按钮在窄屏单行放下 */
+body.ccn-mobile header summary img, body.ccn-mobile #toolbar button img { height: 32px; padding: 4px; }
+body.ccn-mobile #toolbar button { width: 40px; }
+body.ccn-mobile #log .ccn-log-dice svg { width: 22px; height: 22px; }
+body.ccn-mobile #ccn_combatlog { max-height: 110px; }
+body.ccn-mobile aside { width: 196px; }
+

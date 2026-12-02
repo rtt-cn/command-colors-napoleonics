@@ -1,0 +1,24 @@
+{
+ "name": "剧本46",
+ "totalPieces": 225,
+ "units": 39,
+ "french": 19,
+ "allied": 18,
+ "other": 2,
+ "terrain": 37,
+ "terrainCounts": {
+  "森林": 13,
+  "高地": 18,
+  "高地战壕3": 3,
+  "直河": 1,
+  "直桥": 1,
+  "弯河": 1
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 79
+}

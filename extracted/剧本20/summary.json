@@ -1,0 +1,20 @@
+{
+ "name": "剧本20",
+ "totalPieces": 197,
+ "units": 37,
+ "french": 18,
+ "allied": 19,
+ "other": 0,
+ "terrain": 11,
+ "terrainCounts": {
+  "森林": 8,
+  "城镇": 3
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 73
+}

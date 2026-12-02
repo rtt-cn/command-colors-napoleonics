@@ -1,0 +1,3319 @@
+[
+ {
+  "name": "01",
+  "totalPieces": 195,
+  "units": 31,
+  "french": 15,
+  "allied": 16,
+  "other": 0,
+  "terrain": 15,
+  "terrainCounts": {
+   "森林": 6,
+   "城镇": 6,
+   "高地": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 69
+ },
+ {
+  "name": "02",
+  "totalPieces": 217,
+  "units": 35,
+  "french": 18,
+  "allied": 17,
+  "other": 0,
+  "terrain": 33,
+  "terrainCounts": {
+   "直河": 8,
+   "直桥": 4,
+   "渡口": 2,
+   "右河叉": 1,
+   "弯河": 5,
+   "河叉": 1,
+   "森林": 4,
+   "城镇": 4,
+   "湿地": 2,
+   "高地": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 73
+ },
+ {
+  "name": "03",
+  "totalPieces": 205,
+  "units": 32,
+  "french": 16,
+  "allied": 16,
+  "other": 0,
+  "terrain": 24,
+  "terrainCounts": {
+   "直河": 6,
+   "弯桥": 1,
+   "弯河": 3,
+   "渡口": 2,
+   "森林": 8,
+   "城镇": 3,
+   "教堂": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 72
+ },
+ {
+  "name": "04",
+  "totalPieces": 202,
+  "units": 35,
+  "french": 20,
+  "allied": 15,
+  "other": 0,
+  "terrain": 18,
+  "terrainCounts": {
+   "弯桥": 1,
+   "弯河": 1,
+   "森林": 9,
+   "高地": 4,
+   "城镇": 2,
+   "教堂": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 75
+ },
+ {
+  "name": "05",
+  "totalPieces": 176,
+  "units": 19,
+  "french": 9,
+  "allied": 10,
+  "other": 0,
+  "terrain": 8,
+  "terrainCounts": {
+   "高地": 4,
+   "森林": 3,
+   "城镇": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 63
+ },
+ {
+  "name": "06",
+  "totalPieces": 231,
+  "units": 46,
+  "french": 16,
+  "allied": 30,
+  "other": 0,
+  "terrain": 36,
+  "terrainCounts": {
+   "直河": 8,
+   "直桥": 3,
+   "弯河": 2,
+   "湖": 1,
+   "高地": 14,
+   "果园": 2,
+   "城镇": 4,
+   "森林": 1,
+   "有墙农场": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 86
+ },
+ {
+  "name": "07",
+  "totalPieces": 240,
+  "units": 50,
+  "french": 23,
+  "allied": 27,
+  "other": 0,
+  "terrain": 41,
+  "terrainCounts": {
+   "直河": 8,
+   "直桥": 3,
+   "弯河": 2,
+   "城镇": 4,
+   "果园": 2,
+   "有墙农场": 1,
+   "森林": 1,
+   "高地": 20
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "08",
+  "totalPieces": 226,
+  "units": 50,
+  "french": 24,
+  "allied": 26,
+  "other": 0,
+  "terrain": 27,
+  "terrainCounts": {
+   "高地": 18,
+   "城镇": 1,
+   "森林": 6,
+   "果园": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 85
+ },
+ {
+  "name": "09",
+  "totalPieces": 241,
+  "units": 55,
+  "french": 26,
+  "allied": 29,
+  "other": 0,
+  "terrain": 37,
+  "terrainCounts": {
+   "直河": 7,
+   "河流源头": 1,
+   "弯河": 2,
+   "森林": 6,
+   "高地": 17,
+   "城镇": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 92
+ },
+ {
+  "name": "10",
+  "totalPieces": 212,
+  "units": 39,
+  "french": 22,
+  "allied": 17,
+  "other": 0,
+  "terrain": 24,
+  "terrainCounts": {
+   "森林": 10,
+   "高地": 13,
+   "城镇": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 80
+ },
+ {
+  "name": "11",
+  "totalPieces": 226,
+  "units": 40,
+  "french": 21,
+  "allied": 19,
+  "other": 0,
+  "terrain": 37,
+  "terrainCounts": {
+   "弯河": 5,
+   "弯桥": 2,
+   "直河": 7,
+   "高地": 15,
+   "森林": 3,
+   "城镇": 2,
+   "有墙果园": 2,
+   "有墙农场": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 81
+ },
+ {
+  "name": "12",
+  "totalPieces": 213,
+  "units": 38,
+  "french": 19,
+  "allied": 16,
+  "other": 3,
+  "terrain": 26,
+  "terrainCounts": {
+   "湿地": 3,
+   "高地": 9,
+   "森林": 11,
+   "城镇": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 76
+ },
+ {
+  "name": "13",
+  "totalPieces": 210,
+  "units": 41,
+  "french": 21,
+  "allied": 17,
+  "other": 3,
+  "terrain": 20,
+  "terrainCounts": {
+   "森林": 8,
+   "高地": 6,
+   "城镇": 5,
+   "教堂": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 78
+ },
+ {
+  "name": "14",
+  "totalPieces": 216,
+  "units": 48,
+  "french": 26,
+  "allied": 22,
+  "other": 0,
+  "terrain": 19,
+  "terrainCounts": {
+   "森林": 13,
+   "高地": 2,
+   "城镇": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 83
+ },
+ {
+  "name": "15",
+  "totalPieces": 221,
+  "units": 50,
+  "french": 24,
+  "allied": 24,
+  "other": 2,
+  "terrain": 22,
+  "terrainCounts": {
+   "城镇": 5,
+   "风车": 1,
+   "森林": 6,
+   "高地": 10
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 88
+ },
+ {
+  "name": "16",
+  "totalPieces": 210,
+  "units": 20,
+  "french": 10,
+  "allied": 8,
+  "other": 2,
+  "terrain": 41,
+  "terrainCounts": {
+   "直河": 11,
+   "弯河": 5,
+   "弯道渡口": 1,
+   "直桥": 2,
+   "渡口": 1,
+   "左河叉": 1,
+   "高地": 4,
+   "森林": 11,
+   "湿地": 3,
+   "城镇": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 62
+ },
+ {
+  "name": "17",
+  "totalPieces": 224,
+  "units": 42,
+  "french": 23,
+  "allied": 19,
+  "other": 0,
+  "terrain": 33,
+  "terrainCounts": {
+   "直河": 9,
+   "直桥": 1,
+   "左河叉": 1,
+   "弯河": 2,
+   "高地": 10,
+   "森林": 3,
+   "城镇": 5,
+   "有墙果园": 1,
+   "教堂": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 78
+ },
+ {
+  "name": "18",
+  "totalPieces": 213,
+  "units": 33,
+  "french": 16,
+  "allied": 13,
+  "other": 4,
+  "terrain": 31,
+  "terrainCounts": {
+   "直河": 5,
+   "弯河": 4,
+   "高地": 10,
+   "城镇": 2,
+   "森林": 6,
+   "湿地": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 78
+ },
+ {
+  "name": "19",
+  "totalPieces": 188,
+  "units": 26,
+  "french": 13,
+  "allied": 11,
+  "other": 2,
+  "terrain": 13,
+  "terrainCounts": {
+   "森林": 12,
+   "城镇": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 64
+ },
+ {
+  "name": "20",
+  "totalPieces": 201,
+  "units": 34,
+  "french": 17,
+  "allied": 15,
+  "other": 2,
+  "terrain": 18,
+  "terrainCounts": {
+   "高地": 5,
+   "森林": 3,
+   "城镇": 6,
+   "湿地": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 74
+ },
+ {
+  "name": "21",
+  "totalPieces": 199,
+  "units": 30,
+  "french": 16,
+  "allied": 12,
+  "other": 2,
+  "terrain": 20,
+  "terrainCounts": {
+   "直河": 6,
+   "弯河": 1,
+   "湿地": 5,
+   "高地": 3,
+   "城镇": 4,
+   "森林": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 68
+ },
+ {
+  "name": "22",
+  "totalPieces": 202,
+  "units": 30,
+  "french": 16,
+  "allied": 12,
+  "other": 2,
+  "terrain": 23,
+  "terrainCounts": {
+   "直河": 1,
+   "弯河": 4,
+   "湿地": 5,
+   "森林": 7,
+   "高地": 4,
+   "城镇": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 72
+ },
+ {
+  "name": "23",
+  "totalPieces": 215,
+  "units": 37,
+  "french": 19,
+  "allied": 14,
+  "other": 4,
+  "terrain": 29,
+  "terrainCounts": {
+   "直河": 6,
+   "弯河": 8,
+   "高地战壕4": 1,
+   "城堡": 1,
+   "城镇": 3,
+   "战壕3": 1,
+   "森林": 4,
+   "高地": 3,
+   "教堂": 1,
+   "有墙果园": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 75
+ },
+ {
+  "name": "24",
+  "totalPieces": 218,
+  "units": 38,
+  "french": 18,
+  "allied": 20,
+  "other": 0,
+  "terrain": 31,
+  "terrainCounts": {
+   "直河": 5,
+   "直桥": 2,
+   "弯河": 5,
+   "战壕3": 1,
+   "城镇": 3,
+   "森林": 10,
+   "高地": 2,
+   "高地战壕3": 1,
+   "高地战壕4": 1,
+   "高地战壕2": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 77
+ },
+ {
+  "name": "25",
+  "totalPieces": 211,
+  "units": 41,
+  "french": 20,
+  "allied": 21,
+  "other": 0,
+  "terrain": 21,
+  "terrainCounts": {
+   "森林": 17,
+   "城镇": 3,
+   "湿地": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 80
+ },
+ {
+  "name": "26",
+  "totalPieces": 231,
+  "units": 54,
+  "french": 24,
+  "allied": 30,
+  "other": 0,
+  "terrain": 28,
+  "terrainCounts": {
+   "直河": 2,
+   "直桥": 1,
+   "森林": 7,
+   "高地": 14,
+   "城镇": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 90
+ },
+ {
+  "name": "27",
+  "totalPieces": 201,
+  "units": 31,
+  "french": 18,
+  "allied": 13,
+  "other": 0,
+  "terrain": 21,
+  "terrainCounts": {
+   "城镇": 5,
+   "森林": 9,
+   "湖": 5,
+   "高地": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 67
+ },
+ {
+  "name": "28",
+  "totalPieces": 206,
+  "units": 39,
+  "french": 21,
+  "allied": 18,
+  "other": 0,
+  "terrain": 18,
+  "terrainCounts": {
+   "湖": 4,
+   "森林": 1,
+   "城镇": 2,
+   "教堂": 1,
+   "高地": 10
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 82
+ },
+ {
+  "name": "29",
+  "totalPieces": 220,
+  "units": 44,
+  "french": 20,
+  "allied": 24,
+  "other": 0,
+  "terrain": 27,
+  "terrainCounts": {
+   "高地": 15,
+   "风车": 2,
+   "森林": 5,
+   "湖": 3,
+   "城镇": 1,
+   "教堂": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "30",
+  "totalPieces": 221,
+  "units": 44,
+  "french": 21,
+  "allied": 23,
+  "other": 0,
+  "terrain": 28,
+  "terrainCounts": {
+   "高地": 13,
+   "森林": 7,
+   "湖": 3,
+   "城镇": 3,
+   "教堂": 1,
+   "风车": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 79
+ },
+ {
+  "name": "31",
+  "totalPieces": 227,
+  "units": 39,
+  "french": 19,
+  "allied": 20,
+  "other": 0,
+  "terrain": 39,
+  "terrainCounts": {
+   "直河": 11,
+   "弯桥": 1,
+   "弯河": 5,
+   "右河叉": 1,
+   "高地": 12,
+   "城镇": 4,
+   "森林": 5
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 78
+ },
+ {
+  "name": "32",
+  "totalPieces": 227,
+  "units": 46,
+  "french": 24,
+  "allied": 22,
+  "other": 0,
+  "terrain": 32,
+  "terrainCounts": {
+   "弯河": 5,
+   "直河": 2,
+   "渡口": 1,
+   "弯道渡口": 1,
+   "弯桥": 1,
+   "直桥": 1,
+   "高地": 10,
+   "城镇": 3,
+   "森林": 8
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "33",
+  "totalPieces": 218,
+  "units": 38,
+  "french": 13,
+  "allied": 23,
+  "other": 2,
+  "terrain": 31,
+  "terrainCounts": {
+   "高地": 18,
+   "森林": 7,
+   "直河": 1,
+   "弯河": 3,
+   "河流源头": 1,
+   "左河叉": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 76
+ },
+ {
+  "name": "34",
+  "totalPieces": 215,
+  "units": 27,
+  "french": 10,
+  "allied": 17,
+  "other": 0,
+  "terrain": 39,
+  "terrainCounts": {
+   "森林": 8,
+   "高地": 17,
+   "城镇": 2,
+   "直河": 7,
+   "弯河": 5
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 68
+ },
+ {
+  "name": "35",
+  "totalPieces": 213,
+  "units": 30,
+  "french": 11,
+  "allied": 18,
+  "other": 1,
+  "terrain": 35,
+  "terrainCounts": {
+   "高地": 12,
+   "崎岖高地": 13,
+   "森林": 10
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 6,
+  "stacks": 71
+ },
+ {
+  "name": "36",
+  "totalPieces": 226,
+  "units": 39,
+  "french": 19,
+  "allied": 19,
+  "other": 1,
+  "terrain": 38,
+  "terrainCounts": {
+   "高地": 18,
+   "崎岖高地": 4,
+   "森林": 7,
+   "城镇": 3,
+   "直河": 5,
+   "弯河": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 80
+ },
+ {
+  "name": "37",
+  "totalPieces": 234,
+  "units": 38,
+  "french": 19,
+  "allied": 19,
+  "other": 0,
+  "terrain": 47,
+  "terrainCounts": {
+   "高地": 31,
+   "森林": 6,
+   "直河": 4,
+   "弯河": 5,
+   "弯桥": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 74
+ },
+ {
+  "name": "38",
+  "totalPieces": 206,
+  "units": 37,
+  "french": 19,
+  "allied": 16,
+  "other": 2,
+  "terrain": 20,
+  "terrainCounts": {
+   "弯河": 7,
+   "直河": 2,
+   "城镇": 3,
+   "森林": 8
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 75
+ },
+ {
+  "name": "39",
+  "totalPieces": 227,
+  "units": 42,
+  "french": 21,
+  "allied": 20,
+  "other": 1,
+  "terrain": 36,
+  "terrainCounts": {
+   "直河": 7,
+   "弯河": 2,
+   "高地": 11,
+   "森林": 11,
+   "城镇": 4,
+   "河流源头": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "40",
+  "totalPieces": 207,
+  "units": 37,
+  "french": 17,
+  "allied": 20,
+  "other": 0,
+  "terrain": 21,
+  "terrainCounts": {
+   "森林": 7,
+   "高地": 13,
+   "战壕2": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 81
+ },
+ {
+  "name": "41",
+  "totalPieces": 202,
+  "units": 25,
+  "french": 10,
+  "allied": 15,
+  "other": 0,
+  "terrain": 28,
+  "terrainCounts": {
+   "直河": 5,
+   "弯河": 2,
+   "弯道渡口": 1,
+   "弯桥": 1,
+   "有墙农场": 1,
+   "森林": 7,
+   "高地": 5,
+   "教堂": 1,
+   "城镇": 5
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 63
+ },
+ {
+  "name": "42",
+  "totalPieces": 226,
+  "units": 34,
+  "french": 18,
+  "allied": 15,
+  "other": 1,
+  "terrain": 43,
+  "terrainCounts": {
+   "城镇": 4,
+   "高地": 17,
+   "森林": 4,
+   "河流源头": 2,
+   "直河": 9,
+   "弯河": 6,
+   "右河叉": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 70
+ },
+ {
+  "name": "43",
+  "totalPieces": 212,
+  "units": 38,
+  "french": 19,
+  "allied": 19,
+  "other": 0,
+  "terrain": 25,
+  "terrainCounts": {
+   "高地": 14,
+   "直河": 5,
+   "直桥": 1,
+   "弯河": 5
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 74
+ },
+ {
+  "name": "44",
+  "totalPieces": 196,
+  "units": 26,
+  "french": 12,
+  "allied": 14,
+  "other": 0,
+  "terrain": 21,
+  "terrainCounts": {
+   "直河": 3,
+   "高地": 3,
+   "城镇": 3,
+   "森林": 6,
+   "弯河": 5,
+   "弯桥": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 66
+ },
+ {
+  "name": "45",
+  "totalPieces": 229,
+  "units": 45,
+  "french": 23,
+  "allied": 22,
+  "other": 0,
+  "terrain": 35,
+  "terrainCounts": {
+   "城镇": 6,
+   "高地": 9,
+   "直河": 9,
+   "弯河": 7,
+   "河流源头": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 83
+ },
+ {
+  "name": "剧本1",
+  "totalPieces": 207,
+  "units": 36,
+  "french": 18,
+  "allied": 18,
+  "other": 0,
+  "terrain": 22,
+  "terrainCounts": {
+   "高地": 15,
+   "森林": 6,
+   "城镇": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 73
+ },
+ {
+  "name": "剧本10",
+  "totalPieces": 215,
+  "units": 34,
+  "french": 16,
+  "allied": 17,
+  "other": 1,
+  "terrain": 32,
+  "terrainCounts": {
+   "直河": 1,
+   "直桥": 1,
+   "弯河": 2,
+   "高地": 28
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 71
+ },
+ {
+  "name": "剧本11",
+  "totalPieces": 213,
+  "units": 34,
+  "french": 20,
+  "allied": 14,
+  "other": 0,
+  "terrain": 30,
+  "terrainCounts": {
+   "城镇": 2,
+   "风车": 1,
+   "高地": 14,
+   "森林": 4,
+   "直河": 6,
+   "直桥": 1,
+   "弯河": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 72
+ },
+ {
+  "name": "剧本12",
+  "totalPieces": 212,
+  "units": 34,
+  "french": 17,
+  "allied": 16,
+  "other": 1,
+  "terrain": 29,
+  "terrainCounts": {
+   "高地": 28,
+   "城镇": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 73
+ },
+ {
+  "name": "剧本13",
+  "totalPieces": 205,
+  "units": 39,
+  "french": 21,
+  "allied": 18,
+  "other": 0,
+  "terrain": 17,
+  "terrainCounts": {
+   "高地": 5,
+   "森林": 3,
+   "城镇": 4,
+   "战壕2": 2,
+   "直河": 2,
+   "弯河": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 77
+ },
+ {
+  "name": "剧本14",
+  "totalPieces": 204,
+  "units": 46,
+  "french": 24,
+  "allied": 22,
+  "other": 0,
+  "terrain": 9,
+  "terrainCounts": {
+   "森林": 3,
+   "城镇": 3,
+   "高地": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 78
+ },
+ {
+  "name": "剧本15",
+  "totalPieces": 248,
+  "units": 57,
+  "french": 32,
+  "allied": 25,
+  "other": 0,
+  "terrain": 42,
+  "terrainCounts": {
+   "高地": 15,
+   "塔": 1,
+   "城镇": 3,
+   "教堂": 1,
+   "森林": 4,
+   "直河": 9,
+   "弯道渡口": 1,
+   "弯河": 3,
+   "直桥": 2,
+   "渡口": 2,
+   "弯桥": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 90
+ },
+ {
+  "name": "剧本16",
+  "totalPieces": 230,
+  "units": 41,
+  "french": 22,
+  "allied": 18,
+  "other": 1,
+  "terrain": 40,
+  "terrainCounts": {
+   "直河": 8,
+   "弯河": 6,
+   "高地": 21,
+   "高地战壕3": 1,
+   "城镇": 1,
+   "森林": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 81
+ },
+ {
+  "name": "剧本17",
+  "totalPieces": 210,
+  "units": 43,
+  "french": 20,
+  "allied": 22,
+  "other": 1,
+  "terrain": 18,
+  "terrainCounts": {
+   "城镇": 3,
+   "森林": 8,
+   "战壕3": 2,
+   "弯河": 3,
+   "直河": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "剧本18",
+  "totalPieces": 226,
+  "units": 53,
+  "french": 23,
+  "allied": 29,
+  "other": 1,
+  "terrain": 24,
+  "terrainCounts": {
+   "高地": 15,
+   "城镇": 3,
+   "森林": 2,
+   "河流源头": 1,
+   "直河": 1,
+   "弯河": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "剧本19",
+  "totalPieces": 188,
+  "units": 30,
+  "french": 14,
+  "allied": 15,
+  "other": 1,
+  "terrain": 9,
+  "terrainCounts": {
+   "森林": 5,
+   "高地": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 68
+ },
+ {
+  "name": "剧本2",
+  "totalPieces": 206,
+  "units": 30,
+  "french": 18,
+  "allied": 12,
+  "other": 0,
+  "terrain": 27,
+  "terrainCounts": {
+   "高地": 15,
+   "森林": 10,
+   "城镇": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 68
+ },
+ {
+  "name": "剧本20",
+  "totalPieces": 197,
+  "units": 37,
+  "french": 18,
+  "allied": 19,
+  "other": 0,
+  "terrain": 11,
+  "terrainCounts": {
+   "森林": 8,
+   "城镇": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 73
+ },
+ {
+  "name": "剧本21",
+  "totalPieces": 198,
+  "units": 27,
+  "french": 11,
+  "allied": 16,
+  "other": 0,
+  "terrain": 22,
+  "terrainCounts": {
+   "直河": 5,
+   "直桥": 1,
+   "弯河": 5,
+   "森林": 5,
+   "高地": 6
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 68
+ },
+ {
+  "name": "剧本22",
+  "totalPieces": 205,
+  "units": 34,
+  "french": 19,
+  "allied": 13,
+  "other": 2,
+  "terrain": 22,
+  "terrainCounts": {
+   "弯河": 2,
+   "弯桥": 1,
+   "直河": 3,
+   "高地": 9,
+   "森林": 2,
+   "城镇": 2,
+   "风车": 1,
+   "战壕3": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 73
+ },
+ {
+  "name": "剧本23",
+  "totalPieces": 228,
+  "units": 35,
+  "french": 19,
+  "allied": 16,
+  "other": 0,
+  "terrain": 44,
+  "terrainCounts": {
+   "高地": 30,
+   "直河": 3,
+   "河流源头": 1,
+   "弯河": 2,
+   "城镇": 3,
+   "森林": 5
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 71
+ },
+ {
+  "name": "剧本24",
+  "totalPieces": 226,
+  "units": 36,
+  "french": 20,
+  "allied": 15,
+  "other": 1,
+  "terrain": 41,
+  "terrainCounts": {
+   "高地": 21,
+   "森林": 17,
+   "城镇": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 77
+ },
+ {
+  "name": "剧本25",
+  "totalPieces": 218,
+  "units": 38,
+  "french": 19,
+  "allied": 19,
+  "other": 0,
+  "terrain": 31,
+  "terrainCounts": {
+   "森林": 12,
+   "城镇": 1,
+   "高地": 13,
+   "直河": 2,
+   "弯河": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 76
+ },
+ {
+  "name": "剧本26",
+  "totalPieces": 219,
+  "units": 31,
+  "french": 14,
+  "allied": 17,
+  "other": 0,
+  "terrain": 39,
+  "terrainCounts": {
+   "高地": 17,
+   "森林": 9,
+   "城镇": 2,
+   "弯河": 3,
+   "直河": 7,
+   "直桥": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 66
+ },
+ {
+  "name": "剧本27",
+  "totalPieces": 228,
+  "units": 45,
+  "french": 21,
+  "allied": 24,
+  "other": 0,
+  "terrain": 34,
+  "terrainCounts": {
+   "高地": 15,
+   "森林": 3,
+   "城镇": 2,
+   "直河": 7,
+   "直桥": 1,
+   "弯道渡口": 2,
+   "弯河": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 81
+ },
+ {
+  "name": "剧本28",
+  "totalPieces": 214,
+  "units": 33,
+  "french": 15,
+  "allied": 17,
+  "other": 1,
+  "terrain": 32,
+  "terrainCounts": {
+   "高地": 18,
+   "弯河": 5,
+   "直河": 4,
+   "弯桥": 1,
+   "城镇": 1,
+   "森林": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 75
+ },
+ {
+  "name": "剧本29",
+  "totalPieces": 220,
+  "units": 36,
+  "french": 16,
+  "allied": 19,
+  "other": 1,
+  "terrain": 35,
+  "terrainCounts": {
+   "高地": 16,
+   "城镇": 4,
+   "森林": 2,
+   "直河": 9,
+   "直桥": 1,
+   "弯河": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 79
+ },
+ {
+  "name": "剧本3",
+  "totalPieces": 204,
+  "units": 36,
+  "french": 19,
+  "allied": 17,
+  "other": 0,
+  "terrain": 19,
+  "terrainCounts": {
+   "高地": 2,
+   "城镇": 2,
+   "森林": 15
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 74
+ },
+ {
+  "name": "剧本30",
+  "totalPieces": 188,
+  "units": 28,
+  "french": 15,
+  "allied": 13,
+  "other": 0,
+  "terrain": 11,
+  "terrainCounts": {
+   "高地": 6,
+   "城镇": 2,
+   "森林": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 67
+ },
+ {
+  "name": "剧本31",
+  "totalPieces": 206,
+  "units": 44,
+  "french": 24,
+  "allied": 20,
+  "other": 0,
+  "terrain": 13,
+  "terrainCounts": {
+   "森林": 7,
+   "城镇": 3,
+   "高地战壕4": 1,
+   "高地": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 83
+ },
+ {
+  "name": "剧本32",
+  "totalPieces": 231,
+  "units": 39,
+  "french": 17,
+  "allied": 22,
+  "other": 0,
+  "terrain": 43,
+  "terrainCounts": {
+   "弯河": 4,
+   "弯道渡口": 1,
+   "渡口": 1,
+   "直河": 9,
+   "直桥": 1,
+   "高地": 14,
+   "城镇": 3,
+   "森林": 10
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 80
+ },
+ {
+  "name": "剧本33",
+  "totalPieces": 205,
+  "units": 33,
+  "french": 16,
+  "allied": 17,
+  "other": 0,
+  "terrain": 23,
+  "terrainCounts": {
+   "森林": 14,
+   "高地": 7,
+   "城镇": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 73
+ },
+ {
+  "name": "剧本34",
+  "totalPieces": 238,
+  "units": 53,
+  "french": 29,
+  "allied": 24,
+  "other": 0,
+  "terrain": 36,
+  "terrainCounts": {
+   "森林": 10,
+   "高地": 6,
+   "高地战壕3": 3,
+   "城镇": 1,
+   "高地战壕2": 2,
+   "直河": 8,
+   "弯河": 5,
+   "河流源头": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 94
+ },
+ {
+  "name": "剧本35",
+  "totalPieces": 214,
+  "units": 51,
+  "french": 23,
+  "allied": 28,
+  "other": 0,
+  "terrain": 14,
+  "terrainCounts": {
+   "森林": 6,
+   "高地战壕3": 1,
+   "高地": 1,
+   "城镇": 3,
+   "湖": 1,
+   "高地战壕4": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "剧本36",
+  "totalPieces": 218,
+  "units": 44,
+  "french": 21,
+  "allied": 23,
+  "other": 0,
+  "terrain": 25,
+  "terrainCounts": {
+   "高地": 8,
+   "森林": 5,
+   "教堂": 1,
+   "城镇": 4,
+   "直河": 3,
+   "弯桥": 1,
+   "弯河": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 76
+ },
+ {
+  "name": "剧本37",
+  "totalPieces": 235,
+  "units": 48,
+  "french": 22,
+  "allied": 26,
+  "other": 0,
+  "terrain": 38,
+  "terrainCounts": {
+   "高地": 13,
+   "森林": 2,
+   "城镇": 4,
+   "弯河": 7,
+   "直河": 10,
+   "直桥": 1,
+   "右河叉": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 88
+ },
+ {
+  "name": "剧本38",
+  "totalPieces": 210,
+  "units": 39,
+  "french": 18,
+  "allied": 21,
+  "other": 0,
+  "terrain": 22,
+  "terrainCounts": {
+   "直河": 3,
+   "弯河": 6,
+   "直桥": 1,
+   "城镇": 2,
+   "森林": 6,
+   "高地": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 78
+ },
+ {
+  "name": "剧本39",
+  "totalPieces": 243,
+  "units": 49,
+  "french": 22,
+  "allied": 24,
+  "other": 3,
+  "terrain": 45,
+  "terrainCounts": {
+   "高地": 31,
+   "城镇": 3,
+   "直河": 6,
+   "弯河": 3,
+   "直桥": 1,
+   "弯桥": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 86
+ },
+ {
+  "name": "剧本4",
+  "totalPieces": 202,
+  "units": 21,
+  "french": 12,
+  "allied": 9,
+  "other": 0,
+  "terrain": 32,
+  "terrainCounts": {
+   "直河": 9,
+   "直桥": 1,
+   "弯河": 5,
+   "森林": 8,
+   "高地": 7,
+   "城镇": 1,
+   "城堡": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 62
+ },
+ {
+  "name": "剧本40",
+  "totalPieces": 222,
+  "units": 46,
+  "french": 23,
+  "allied": 23,
+  "other": 0,
+  "terrain": 27,
+  "terrainCounts": {
+   "直河": 4,
+   "弯桥": 1,
+   "弯河": 4,
+   "渡口": 1,
+   "高地": 14,
+   "教堂": 1,
+   "城镇": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 83
+ },
+ {
+  "name": "剧本41",
+  "totalPieces": 215,
+  "units": 38,
+  "french": 21,
+  "allied": 17,
+  "other": 0,
+  "terrain": 28,
+  "terrainCounts": {
+   "城镇": 1,
+   "高地": 16,
+   "崎岖高地": 4,
+   "直河": 2,
+   "直桥": 1,
+   "河流源头": 1,
+   "弯河": 2,
+   "森林": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 78
+ },
+ {
+  "name": "剧本42",
+  "totalPieces": 192,
+  "units": 28,
+  "french": 10,
+  "allied": 15,
+  "other": 3,
+  "terrain": 15,
+  "terrainCounts": {
+   "森林": 12,
+   "城镇": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 67
+ },
+ {
+  "name": "剧本44",
+  "totalPieces": 230,
+  "units": 35,
+  "french": 16,
+  "allied": 16,
+  "other": 3,
+  "terrain": 46,
+  "terrainCounts": {
+   "高地": 24,
+   "森林": 11,
+   "直河": 6,
+   "弯河": 5
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 73
+ },
+ {
+  "name": "剧本45",
+  "totalPieces": 215,
+  "units": 45,
+  "french": 19,
+  "allied": 26,
+  "other": 0,
+  "terrain": 21,
+  "terrainCounts": {
+   "高地": 14,
+   "森林": 4,
+   "城镇": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 85
+ },
+ {
+  "name": "剧本46",
+  "totalPieces": 225,
+  "units": 39,
+  "french": 19,
+  "allied": 18,
+  "other": 2,
+  "terrain": 37,
+  "terrainCounts": {
+   "森林": 13,
+   "高地": 18,
+   "高地战壕3": 3,
+   "直河": 1,
+   "直桥": 1,
+   "弯河": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 79
+ },
+ {
+  "name": "剧本47",
+  "totalPieces": 211,
+  "units": 40,
+  "french": 13,
+  "allied": 27,
+  "other": 0,
+  "terrain": 22,
+  "terrainCounts": {
+   "森林": 12,
+   "城镇": 4,
+   "高地": 6
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 81
+ },
+ {
+  "name": "剧本48",
+  "totalPieces": 217,
+  "units": 46,
+  "french": 18,
+  "allied": 23,
+  "other": 5,
+  "terrain": 22,
+  "terrainCounts": {
+   "湿地": 4,
+   "城镇": 3,
+   "高地": 2,
+   "森林": 13
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "剧本49",
+  "totalPieces": 216,
+  "units": 41,
+  "french": 15,
+  "allied": 26,
+  "other": 0,
+  "terrain": 26,
+  "terrainCounts": {
+   "直河": 2,
+   "弯河": 3,
+   "森林": 10,
+   "城镇": 5,
+   "高地": 6
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 76
+ },
+ {
+  "name": "剧本5",
+  "totalPieces": 221,
+  "units": 50,
+  "french": 26,
+  "allied": 24,
+  "other": 0,
+  "terrain": 22,
+  "terrainCounts": {
+   "城镇": 3,
+   "高地": 5,
+   "森林": 14
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 86
+ },
+ {
+  "name": "剧本50",
+  "totalPieces": 219,
+  "units": 52,
+  "french": 25,
+  "allied": 27,
+  "other": 0,
+  "terrain": 18,
+  "terrainCounts": {
+   "城镇": 8,
+   "森林": 5,
+   "教堂": 1,
+   "高地": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "剧本52",
+  "totalPieces": 214,
+  "units": 45,
+  "french": 19,
+  "allied": 26,
+  "other": 0,
+  "terrain": 20,
+  "terrainCounts": {
+   "高地": 8,
+   "城镇": 6,
+   "教堂": 1,
+   "森林": 5
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "剧本53",
+  "totalPieces": 213,
+  "units": 31,
+  "french": 12,
+  "allied": 19,
+  "other": 0,
+  "terrain": 33,
+  "terrainCounts": {
+   "城镇": 8,
+   "高地": 8,
+   "森林": 9,
+   "直河": 3,
+   "直桥": 1,
+   "弯河": 2,
+   "战壕4": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 68
+ },
+ {
+  "name": "剧本54",
+  "totalPieces": 218,
+  "units": 45,
+  "french": 20,
+  "allied": 25,
+  "other": 0,
+  "terrain": 24,
+  "terrainCounts": {
+   "高地": 12,
+   "城镇": 5,
+   "森林": 4,
+   "直河": 1,
+   "弯河": 1,
+   "河流源头": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "剧本55",
+  "totalPieces": 221,
+  "units": 45,
+  "french": 18,
+  "allied": 27,
+  "other": 0,
+  "terrain": 27,
+  "terrainCounts": {
+   "城镇": 4,
+   "森林": 5,
+   "高地": 7,
+   "直河": 3,
+   "直桥": 1,
+   "弯河": 4,
+   "弯道渡口": 1,
+   "塔": 1,
+   "有墙农场": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 83
+ },
+ {
+  "name": "剧本56",
+  "totalPieces": 231,
+  "units": 47,
+  "french": 20,
+  "allied": 27,
+  "other": 0,
+  "terrain": 35,
+  "terrainCounts": {
+   "高地": 10,
+   "城镇": 5,
+   "森林": 2,
+   "直河": 7,
+   "直桥": 2,
+   "弯河": 7,
+   "弯桥": 1,
+   "战壕3": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 82
+ },
+ {
+  "name": "剧本57",
+  "totalPieces": 215,
+  "units": 46,
+  "french": 24,
+  "allied": 22,
+  "other": 0,
+  "terrain": 20,
+  "terrainCounts": {
+   "直河": 3,
+   "森林": 10,
+   "城镇": 4,
+   "高地": 2,
+   "有墙农场": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "剧本58",
+  "totalPieces": 187,
+  "units": 25,
+  "french": 17,
+  "allied": 8,
+  "other": 0,
+  "terrain": 13,
+  "terrainCounts": {
+   "城镇": 5,
+   "森林": 8
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 71
+ },
+ {
+  "name": "剧本59",
+  "totalPieces": 208,
+  "units": 35,
+  "french": 16,
+  "allied": 19,
+  "other": 0,
+  "terrain": 24,
+  "terrainCounts": {
+   "弯河": 7,
+   "直河": 2,
+   "高地": 4,
+   "城镇": 4,
+   "森林": 7
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 72
+ },
+ {
+  "name": "剧本6",
+  "totalPieces": 209,
+  "units": 41,
+  "french": 22,
+  "allied": 19,
+  "other": 0,
+  "terrain": 19,
+  "terrainCounts": {
+   "高地": 5,
+   "森林": 12,
+   "城镇": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 78
+ },
+ {
+  "name": "剧本60",
+  "totalPieces": 223,
+  "units": 41,
+  "french": 21,
+  "allied": 17,
+  "other": 3,
+  "terrain": 33,
+  "terrainCounts": {
+   "弯河": 4,
+   "直河": 8,
+   "直桥": 3,
+   "渡口": 1,
+   "城镇": 5,
+   "高地": 8,
+   "森林": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "剧本61",
+  "totalPieces": 210,
+  "units": 42,
+  "french": 19,
+  "allied": 23,
+  "other": 0,
+  "terrain": 19,
+  "terrainCounts": {
+   "高地": 6,
+   "森林": 5,
+   "城镇": 3,
+   "直河": 2,
+   "弯河": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 82
+ },
+ {
+  "name": "剧本62",
+  "totalPieces": 215,
+  "units": 39,
+  "french": 14,
+  "allied": 23,
+  "other": 2,
+  "terrain": 27,
+  "terrainCounts": {
+   "森林": 19,
+   "教堂": 1,
+   "城镇": 2,
+   "高地": 5
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 79
+ },
+ {
+  "name": "剧本63",
+  "totalPieces": 219,
+  "units": 43,
+  "french": 19,
+  "allied": 24,
+  "other": 0,
+  "terrain": 27,
+  "terrainCounts": {
+   "直河": 4,
+   "直桥": 1,
+   "渡口": 2,
+   "弯河": 1,
+   "城镇": 4,
+   "森林": 6,
+   "高地": 9
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "剧本64",
+  "totalPieces": 222,
+  "units": 33,
+  "french": 12,
+  "allied": 19,
+  "other": 2,
+  "terrain": 40,
+  "terrainCounts": {
+   "高地": 14,
+   "城镇": 2,
+   "森林": 10,
+   "直河": 4,
+   "直桥": 2,
+   "弯河": 7,
+   "弯道渡口": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 78
+ },
+ {
+  "name": "剧本65",
+  "totalPieces": 213,
+  "units": 46,
+  "french": 22,
+  "allied": 24,
+  "other": 0,
+  "terrain": 18,
+  "terrainCounts": {
+   "高地": 8,
+   "森林": 7,
+   "城镇": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 80
+ },
+ {
+  "name": "剧本66",
+  "totalPieces": 214,
+  "units": 46,
+  "french": 16,
+  "allied": 26,
+  "other": 4,
+  "terrain": 19,
+  "terrainCounts": {
+   "城镇": 3,
+   "森林": 4,
+   "高地": 6,
+   "崎岖高地": 6
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "剧本67",
+  "totalPieces": 214,
+  "units": 44,
+  "french": 20,
+  "allied": 20,
+  "other": 4,
+  "terrain": 21,
+  "terrainCounts": {
+   "高地": 13,
+   "城镇": 6,
+   "森林": 2
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "剧本68",
+  "totalPieces": 228,
+  "units": 43,
+  "french": 20,
+  "allied": 22,
+  "other": 1,
+  "terrain": 36,
+  "terrainCounts": {
+   "高地": 12,
+   "森林": 12,
+   "城镇": 2,
+   "直河": 7,
+   "直桥": 2,
+   "河流源头": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 79
+ },
+ {
+  "name": "剧本69",
+  "totalPieces": 248,
+  "units": 65,
+  "french": 34,
+  "allied": 26,
+  "other": 5,
+  "terrain": 36,
+  "terrainCounts": {
+   "森林": 3,
+   "高地": 11,
+   "风车": 1,
+   "城镇": 4,
+   "教堂": 1,
+   "直桥": 3,
+   "直河": 5,
+   "弯河": 7,
+   "弯桥": 1
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 127
+ },
+ {
+  "name": "剧本7",
+  "totalPieces": 206,
+  "units": 28,
+  "french": 16,
+  "allied": 12,
+  "other": 0,
+  "terrain": 29,
+  "terrainCounts": {
+   "城镇": 4,
+   "高地": 9,
+   "森林": 7,
+   "直河": 6,
+   "弯河": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 66
+ },
+ {
+  "name": "剧本70",
+  "totalPieces": 222,
+  "units": 49,
+  "french": 20,
+  "allied": 27,
+  "other": 2,
+  "terrain": 24,
+  "terrainCounts": {
+   "森林": 12,
+   "教堂": 1,
+   "城镇": 4,
+   "高地": 7
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "剧本71",
+  "totalPieces": 227,
+  "units": 45,
+  "french": 23,
+  "allied": 19,
+  "other": 3,
+  "terrain": 33,
+  "terrainCounts": {
+   "高地": 6,
+   "直河": 4,
+   "直桥": 3,
+   "弯河": 7,
+   "弯桥": 1,
+   "城镇": 5,
+   "风车": 1,
+   "森林": 5,
+   "教堂": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 81
+ },
+ {
+  "name": "剧本72",
+  "totalPieces": 221,
+  "units": 47,
+  "french": 22,
+  "allied": 23,
+  "other": 2,
+  "terrain": 25,
+  "terrainCounts": {
+   "高地": 14,
+   "有墙农场": 2,
+   "森林": 8,
+   "城镇": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "剧本73",
+  "totalPieces": 225,
+  "units": 42,
+  "french": 23,
+  "allied": 18,
+  "other": 1,
+  "terrain": 34,
+  "terrainCounts": {
+   "高地": 15,
+   "森林": 10,
+   "果园": 4,
+   "有墙果园": 2,
+   "有墙农场": 3
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 79
+ },
+ {
+  "name": "剧本8",
+  "totalPieces": 218,
+  "units": 49,
+  "french": 24,
+  "allied": 25,
+  "other": 0,
+  "terrain": 20,
+  "terrainCounts": {
+   "高地": 8,
+   "森林": 4,
+   "教堂": 1,
+   "湿地": 3,
+   "城镇": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 86
+ },
+ {
+  "name": "剧本9",
+  "totalPieces": 207,
+  "units": 41,
+  "french": 18,
+  "allied": 23,
+  "other": 0,
+  "terrain": 17,
+  "terrainCounts": {
+   "高地": 9,
+   "森林": 4,
+   "城镇": 3,
+   "有墙果园": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 79
+ },
+ {
+  "name": "埃斯皮诺萨",
+  "totalPieces": 227,
+  "units": 41,
+  "french": 20,
+  "allied": 20,
+  "other": 1,
+  "terrain": 36,
+  "terrainCounts": {
+   "直河": 7,
+   "弯河": 2,
+   "高地": 11,
+   "森林": 11,
+   "城镇": 4,
+   "河流源头": 1
+  },
+  "cards": 143,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 51
+  },
+  "dice": 7,
+  "stacks": 87
+ },
+ {
+  "name": "布尔戈斯",
+  "totalPieces": 206,
+  "units": 37,
+  "french": 19,
+  "allied": 16,
+  "other": 2,
+  "terrain": 20,
+  "terrainCounts": {
+   "弯河": 7,
+   "直河": 2,
+   "城镇": 3,
+   "森林": 8
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 75
+ },
+ {
+  "name": "普鲁士01",
+  "totalPieces": 211,
+  "units": 36,
+  "french": 20,
+  "allied": 16,
+  "other": 0,
+  "terrain": 25,
+  "terrainCounts": {
+   "森林": 10,
+   "湿地": 3,
+   "城镇": 3,
+   "高地": 9
+  },
+  "cards": 143,
+  "cardCounts": {
+   "指挥卡": 93,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 99
+ },
+ {
+  "name": "普鲁士02",
+  "totalPieces": 208,
+  "units": 38,
+  "french": 21,
+  "allied": 17,
+  "other": 0,
+  "terrain": 20,
+  "terrainCounts": {
+   "高地": 6,
+   "森林": 8,
+   "城镇": 5,
+   "教堂": 1
+  },
+  "cards": 143,
+  "cardCounts": {
+   "指挥卡": 93,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 100
+ },
+ {
+  "name": "普鲁士03",
+  "totalPieces": 217,
+  "units": 48,
+  "french": 26,
+  "allied": 22,
+  "other": 0,
+  "terrain": 19,
+  "terrainCounts": {
+   "森林": 13,
+   "高地": 2,
+   "城镇": 4
+  },
+  "cards": 143,
+  "cardCounts": {
+   "指挥卡": 93,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 111
+ },
+ {
+  "name": "普鲁士04",
+  "totalPieces": 218,
+  "units": 48,
+  "french": 24,
+  "allied": 24,
+  "other": 0,
+  "terrain": 21,
+  "terrainCounts": {
+   "城镇": 4,
+   "风车": 1,
+   "森林": 6,
+   "高地": 10
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 106
+ },
+ {
+  "name": "普鲁士18",
+  "totalPieces": 241,
+  "units": 53,
+  "french": 27,
+  "allied": 26,
+  "other": 0,
+  "terrain": 36,
+  "terrainCounts": {
+   "森林": 3,
+   "高地": 11,
+   "风车": 1,
+   "城镇": 4,
+   "教堂": 1,
+   "直桥": 3,
+   "直河": 5,
+   "弯河": 7,
+   "弯桥": 1
+  },
+  "cards": 145,
+  "cardCounts": {
+   "指挥卡": 95,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 115
+ },
+ {
+  "name": "本体01",
+  "totalPieces": 214,
+  "units": 28,
+  "french": 11,
+  "allied": 17,
+  "other": 0,
+  "terrain": 39,
+  "terrainCounts": {
+   "森林": 8,
+   "高地": 17,
+   "城镇": 2,
+   "直河": 7,
+   "弯河": 5
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 85
+ },
+ {
+  "name": "本体02",
+  "totalPieces": 211,
+  "units": 29,
+  "french": 11,
+  "allied": 18,
+  "other": 0,
+  "terrain": 35,
+  "terrainCounts": {
+   "高地": 12,
+   "崎岖高地": 13,
+   "森林": 10
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 88
+ },
+ {
+  "name": "本体03",
+  "totalPieces": 224,
+  "units": 39,
+  "french": 19,
+  "allied": 19,
+  "other": 1,
+  "terrain": 38,
+  "terrainCounts": {
+   "高地": 18,
+   "森林": 7,
+   "崎岖高地": 4,
+   "城镇": 3,
+   "直河": 5,
+   "弯河": 1
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 98
+ },
+ {
+  "name": "本体04",
+  "totalPieces": 224,
+  "units": 33,
+  "french": 18,
+  "allied": 14,
+  "other": 1,
+  "terrain": 44,
+  "terrainCounts": {
+   "城镇": 4,
+   "森林": 5,
+   "高地": 18,
+   "直河": 9,
+   "河流源头": 2,
+   "弯河": 5,
+   "右河叉": 1
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 88
+ },
+ {
+  "name": "本体05",
+  "totalPieces": 227,
+  "units": 40,
+  "french": 21,
+  "allied": 18,
+  "other": 1,
+  "terrain": 40,
+  "terrainCounts": {
+   "森林": 3,
+   "高地": 21,
+   "高地战壕3": 1,
+   "直河": 8,
+   "弯河": 6,
+   "城镇": 1
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 98
+ },
+ {
+  "name": "本体06",
+  "totalPieces": 204,
+  "units": 35,
+  "french": 19,
+  "allied": 14,
+  "other": 2,
+  "terrain": 22,
+  "terrainCounts": {
+   "弯河": 2,
+   "直河": 3,
+   "弯桥": 1,
+   "高地": 9,
+   "森林": 2,
+   "城镇": 2,
+   "风车": 1,
+   "战壕3": 2
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 91
+ },
+ {
+  "name": "本体07",
+  "totalPieces": 224,
+  "units": 35,
+  "french": 19,
+  "allied": 16,
+  "other": 0,
+  "terrain": 42,
+  "terrainCounts": {
+   "高地": 28,
+   "森林": 5,
+   "直河": 3,
+   "河流源头": 1,
+   "弯河": 2,
+   "城镇": 3
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 89
+ },
+ {
+  "name": "本体08",
+  "totalPieces": 225,
+  "units": 36,
+  "french": 20,
+  "allied": 15,
+  "other": 1,
+  "terrain": 42,
+  "terrainCounts": {
+   "高地": 21,
+   "森林": 17,
+   "城镇": 4
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 95
+ },
+ {
+  "name": "本体09",
+  "totalPieces": 215,
+  "units": 30,
+  "french": 14,
+  "allied": 16,
+  "other": 0,
+  "terrain": 38,
+  "terrainCounts": {
+   "高地": 16,
+   "弯河": 3,
+   "直河": 7,
+   "直桥": 1,
+   "森林": 9,
+   "城镇": 2
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "本体10",
+  "totalPieces": 212,
+  "units": 33,
+  "french": 15,
+  "allied": 17,
+  "other": 1,
+  "terrain": 32,
+  "terrainCounts": {
+   "弯河": 5,
+   "直河": 4,
+   "弯桥": 1,
+   "城镇": 1,
+   "高地": 18,
+   "森林": 3
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 90
+ },
+ {
+  "name": "本体11",
+  "totalPieces": 221,
+  "units": 36,
+  "french": 16,
+  "allied": 19,
+  "other": 1,
+  "terrain": 38,
+  "terrainCounts": {
+   "高地": 18,
+   "直河": 9,
+   "弯河": 3,
+   "直桥": 1,
+   "城镇": 4,
+   "森林": 3
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 97
+ },
+ {
+  "name": "本体12",
+  "totalPieces": 187,
+  "units": 28,
+  "french": 15,
+  "allied": 13,
+  "other": 0,
+  "terrain": 12,
+  "terrainCounts": {
+   "城镇": 2,
+   "高地": 6,
+   "森林": 4
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 84
+ },
+ {
+  "name": "本体13",
+  "totalPieces": 220,
+  "units": 33,
+  "french": 14,
+  "allied": 19,
+  "other": 0,
+  "terrain": 40,
+  "terrainCounts": {
+   "森林": 10,
+   "高地": 14,
+   "城镇": 2,
+   "弯河": 7,
+   "直河": 4,
+   "直桥": 2,
+   "弯道渡口": 1
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 92
+ },
+ {
+  "name": "本体14",
+  "totalPieces": 226,
+  "units": 43,
+  "french": 20,
+  "allied": 22,
+  "other": 1,
+  "terrain": 36,
+  "terrainCounts": {
+   "高地": 12,
+   "森林": 12,
+   "河流源头": 1,
+   "直河": 7,
+   "直桥": 2,
+   "城镇": 2
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 99
+ },
+ {
+  "name": "本体15",
+  "totalPieces": 220,
+  "units": 47,
+  "french": 22,
+  "allied": 23,
+  "other": 2,
+  "terrain": 26,
+  "terrainCounts": {
+   "森林": 8,
+   "高地": 14,
+   "城镇": 2,
+   "有墙农场": 2
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 104
+ },
+ {
+  "name": "索莫西拉",
+  "totalPieces": 208,
+  "units": 38,
+  "french": 17,
+  "allied": 20,
+  "other": 1,
+  "terrain": 21,
+  "terrainCounts": {
+   "森林": 7,
+   "高地": 13,
+   "战壕2": 1
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 82
+ },
+ {
+  "name": "耶拿",
+  "totalPieces": 216,
+  "units": 48,
+  "french": 26,
+  "allied": 22,
+  "other": 0,
+  "terrain": 19,
+  "terrainCounts": {
+   "森林": 13,
+   "高地": 2,
+   "城镇": 4
+  },
+  "cards": 142,
+  "cardCounts": {
+   "指挥卡": 92,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 83
+ },
+ {
+  "name": "西班牙01",
+  "totalPieces": 217,
+  "units": 38,
+  "french": 15,
+  "allied": 23,
+  "other": 0,
+  "terrain": 32,
+  "terrainCounts": {
+   "森林": 7,
+   "高地": 18,
+   "左河叉": 1,
+   "直河": 2,
+   "弯河": 3,
+   "河流源头": 1
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 93
+ },
+ {
+  "name": "西班牙02",
+  "totalPieces": 229,
+  "units": 38,
+  "french": 19,
+  "allied": 19,
+  "other": 0,
+  "terrain": 44,
+  "terrainCounts": {
+   "高地": 29,
+   "森林": 5,
+   "直河": 4,
+   "弯河": 5,
+   "弯桥": 1
+  },
+  "cards": 140,
+  "cardCounts": {
+   "指挥卡": 90,
+   "战术卡": 50
+  },
+  "dice": 7,
+  "stacks": 94
+ }
+]

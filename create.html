@@ -1,0 +1,315 @@
+<style>
+/* 两级剧本选择器（ccn 专属）：按钮式 + 随机 + 真实瓦片缩略图 */
+.ccn_picker { display: flex; gap: 20px; align-items: flex-start; margin: 14px 0; }
+.ccn_thumb_nav { display: flex; align-items: center; gap: 4px; margin-top: 68px; }
+.ccn_thumb_box { flex: 0 0 auto; border: 1px solid #cfc7b5; border-radius: 8px; padding: 6px; background: #faf7ef; }
+.ccn_thumb_box svg { display: block; width: 480px; height: auto; }
+#ccn_thumb { min-height: 40px; color: #8a8374; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+.ccn_arrow {
+	width: 36px; height: 64px; flex: 0 0 auto; cursor: pointer;
+	display: flex; align-items: center; justify-content: center;
+	border: 1px solid #b0a890; border-radius: 7px;
+	background: #f4f0e6; color: #4a4436;
+	transition: background .15s, color .15s, border-color .15s;
+}
+.ccn_arrow:hover { background: #e6e0cf; color: #41608f; border-color: #8f8668; }
+.ccn_arrow svg { width: 22px; height: 22px; display: block; }
+.ccn_controls { flex: 1 1 auto; min-width: 320px; }
+.ccn_pick_row { margin: 10px 0; }
+.ccn_pick_label { font-weight: bold; color: #5a5345; margin-bottom: 8px; font-size: 14px; }
+.ccn_pick_btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.ccn_pick_btn {
+	padding: 8px 14px;
+	border: 1px solid #b0a890;
+	border-radius: 7px;
+	background: #f4f0e6;
+	color: #4a4436;
+	cursor: pointer;
+	font-size: 14px;
+	line-height: 1.35;
+	transition: background .15s, color .15s, border-color .15s;
+}
+.ccn_pick_btn:hover { background: #e6e0cf; border-color: #8f8668; }
+.ccn_pick_btn.sel { background: #41608f; border-color: #41608f; color: #fff; }
+#ccn_rand {
+	padding: 8px 16px; font-size: 14px; cursor: pointer;
+	border: 1px solid #41608f; border-radius: 7px; background: #41608f; color: #fff;
+}
+#ccn_rand:hover { background: #35517a; }
+#ccn_pick_hint { color: #8a8374; font-size: 13px; margin: 8px 0 0; }
+
+/* 移动端适配：剧本选择器改为纵向堆叠，缩略图自适应宽度，消灭横向溢出 */
+@media (max-width: 760px) {
+	article, article.wide { max-width: 100vw; padding: 6px 10px; box-sizing: border-box; }
+	.ccn_picker { flex-direction: column; align-items: stretch; gap: 10px; }
+	.ccn_thumb_nav { margin-top: 4px; width: 100%; box-sizing: border-box; }
+	.ccn_thumb_box { flex: 1 1 auto; min-width: 0; box-sizing: border-box; }
+	.ccn_thumb_box svg { width: 100% !important; height: auto; max-width: 480px; margin: 0 auto; }
+	.ccn_controls { min-width: 0; width: 100%; box-sizing: border-box; }
+	.ccn_arrow { width: 32px; height: 48px; }
+	.ccn_pick_btn { font-size: 13px; padding: 7px 11px; }
+}
+</style>
+
+<div class="ccn_picker">
+	<div class="ccn_thumb_nav">
+		<button type="button" id="ccn_prev" class="ccn_arrow" title="上一个剧本"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.5 4.5 L7 12 L14.5 19.5" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+		<div class="ccn_thumb_box">
+			<div id="ccn_thumb">地图预览加载中…</div>
+		</div>
+		<button type="button" id="ccn_next" class="ccn_arrow" title="下一个剧本"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 4.5 L17 12 L9.5 19.5" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+	</div>
+	<div class="ccn_controls">
+		<div class="ccn_pick_row">
+			<div class="ccn_pick_label">① 选择剧本大类</div>
+			<div class="ccn_pick_btns" id="ccn_group_btns"></div>
+		</div>
+		<div class="ccn_pick_row" id="ccn_scene_row">
+			<div class="ccn_pick_label">② 选择剧本&nbsp;&nbsp;<button type="button" id="ccn_rand" title="随机选择一个剧本">🎲 随机</button></div>
+			<div class="ccn_pick_btns" id="ccn_scene_btns"></div>
+		</div>
+		<p id="ccn_pick_hint"></p>
+	</div>
+</div>
+
+<input type="hidden" name="scenario" id="ccn_scenario_val">
+
+<script>
+(function () {
+	// 页面容器加 wide 类，充分利用横向空间（默认 article 仅 824px）
+	var art = document.querySelector('article')
+	if (art) art.classList.add('wide')
+
+	var sel = document.querySelector('select[name="scenario"]')
+	if (!sel) return
+
+	// 收集 optgroup -> 剧本列表
+	var groups = []
+	var flat = []
+	var ogs = sel.querySelectorAll('optgroup')
+	if (ogs.length) {
+		ogs.forEach(function (og) {
+			var opts = []
+			og.querySelectorAll('option').forEach(function (o) { opts.push({ v: o.value, t: o.textContent }) })
+			groups.push({ label: og.label, opts: opts })
+		})
+	} else {
+		var fs = []
+		sel.querySelectorAll('option').forEach(function (o) { fs.push({ v: o.value, t: o.textContent }) })
+		groups.push({ label: '剧本', opts: fs })
+	}
+	if (!groups.length) return
+	groups.forEach(function (g) { flat = flat.concat(g.opts) })
+	// 热门剧本：作为"剧本大类"之一（与其他大类完全一致的逻辑；原剧本保留在列表中，非剪切）
+	// 注意 value 用显示名（与 <select> option 一致），dirMap 才能查到目录出预览
+	groups.unshift({ label: '热门', opts: [{ v: '滑铁卢战役', t: '滑铁卢战役（1815.6.18，英法）' }] })
+	flat = groups.reduce(function (a, g) { return a.concat(g.opts) }, [])
+
+	// 隐藏原下拉，改由隐藏字段提交
+	sel.disabled = true
+	sel.style.display = 'none'
+	var hid = document.getElementById('ccn_scenario_val')
+	var current = sel.value || flat[0].v
+	hid.value = current
+
+	var gbox = document.getElementById('ccn_group_btns')
+	var sbox = document.getElementById('ccn_scene_btns')
+	var sceneRow = document.getElementById('ccn_scene_row')
+	var thumb = document.getElementById('ccn_thumb')
+	var hint = document.getElementById('ccn_pick_hint')
+	var curGroup = 0
+	var dirMap = null
+
+	// 应用 base（兼容根路径与子路径部署）：
+	//   /create/ccn → /ccn/ ；  /ccn/create.html → /ccn/ ；  /rtt/create/ccn → /rtt/ccn/
+	var APP_BASE = (function () {
+		var p = location.pathname
+		var ci = p.indexOf('/create/')
+		if (ci >= 0) {
+			var parts = p.split('/')
+			var tIdx = parts.indexOf('create')
+			var out = parts.slice(0, tIdx)
+			if (parts[tIdx + 1]) out.push(parts[tIdx + 1])
+			return out.join('/') + '/'
+		}
+		var m = p.match(/^(\/.*\/)[^/]+$/)
+		return m ? m[1] : '/'
+	})()
+
+	// 加载 显示名 -> 目录 映射，用于缩略图
+	fetch(APP_BASE + 'extracted/scenario-groups.json')
+		.then(function (r) { return r.json() })
+		.then(function (d) { dirMap = d.dirByDisplay; refreshThumb() })
+		.catch(function () { })
+
+	// 算子图片索引：文件名 -> images_organized 相对路径（与游戏内一致）
+	var unitImgIndex = null
+	fetch(APP_BASE + 'extracted/unit-images-index.json')
+		.then(function (r) { return r.json() })
+		.then(function (d) { unitImgIndex = d; refreshThumb() })
+		.catch(function () { unitImgIndex = {} })
+
+	// ---- 瓦片图片（与游戏内 play.js 一致）----
+	var IMG = APP_BASE + 'images_organized/地形/'
+	var RIVER_IMG = {
+		'直河': '直河.png', '弯河': '弯河.png',
+		'直桥': '直桥.png', '弯桥': '弯桥.png',
+		'直断桥': '直断桥.png', '弯断桥': '弯断桥.png',
+		'渡口': '渡口.png', '弯道渡口': '弯道渡口.png',
+		'河叉': '河叉.png', '左河叉': '左河叉.png', '右河叉': '右河叉.png',
+		'河流源头': '河流源头.png'
+	}
+	function tileImage(name) {
+		if (!name) return IMG + '平地.png'
+		if (RIVER_IMG[name]) return IMG + RIVER_IMG[name]
+		var f = '平地.png'
+		if (name.indexOf('高地') >= 0 && name.indexOf('战壕') >= 0) f = 'Tile_HillEntrenchments.png'
+		else if (name.indexOf('高地') >= 0) f = 'Tile_Hill.png'
+		else if (name.indexOf('森林') >= 0 && name.indexOf('战壕') >= 0) f = 'Tile_Forest_entrenchment.png'
+		else if (name.indexOf('森林') >= 0) f = 'Tile_Forest.png'
+		else if (name.indexOf('城镇') >= 0 && name.indexOf('战壕') >= 0) f = 'Tile_Town_Entrenchments.png'
+		else if (name.indexOf('城镇') >= 0) f = 'Tile_Town.png'
+		else if (name.indexOf('风车') >= 0) f = 'Tile_TownWindmill.png'
+		else if (name.indexOf('教堂') >= 0) f = 'Church.png'
+		else if (name.indexOf('城堡') >= 0) f = 'Tile_Castle.png'
+		else if (name.indexOf('塔') >= 0) f = 'Tile_Tower.png'
+		else if (name.indexOf('果园') >= 0 || name.indexOf('葡萄园') >= 0) f = 'Tile_orchard_vineyard.png'
+		else if (name.indexOf('湿地') >= 0) f = '湿地.png'
+		else if (name.indexOf('湖') >= 0) f = '湖.png'
+		else if (name.indexOf('战壕') >= 0) f = 'Tile_Entrenchments.png'
+		return IMG + f
+	}
+
+	// ---- 两级按钮 ----
+	function selectGroup(gi) {
+		curGroup = gi
+		;[].forEach.call(gbox.children, function (b, i) { b.classList.toggle('sel', i === gi) })
+		sbox.innerHTML = ''
+		groups[gi].opts.forEach(function (o) {
+			var b = document.createElement('button')
+			b.type = 'button'
+			b.className = 'ccn_pick_btn' + (o.v === hid.value ? ' sel' : '')
+			b.textContent = o.t
+			b.onclick = function () {
+				hid.value = o.v
+				;[].forEach.call(sbox.children, function (x) { x.classList.remove('sel') })
+				b.classList.add('sel')
+				updateHint()
+				refreshThumb()
+			}
+			sbox.appendChild(b)
+		})
+		sceneRow.style.display = ''
+		updateHint()
+		refreshThumb()
+	}
+
+	function updateHint() {
+		hint.textContent = '已选择：' + groups[curGroup].label + ' → ' + (hid.value || '')
+	}
+
+	groups.forEach(function (g, gi) {
+		var b = document.createElement('button')
+		b.type = 'button'
+		b.className = 'ccn_pick_btn' + (gi === curGroup ? ' sel' : '')
+		b.textContent = g.label + '（' + g.opts.length + '）'
+		b.onclick = function () { selectGroup(gi) }
+		gbox.appendChild(b)
+	})
+
+	// ---- 随机 ----
+	document.getElementById('ccn_rand').onclick = function () {
+		var pick = flat[Math.floor(Math.random() * flat.length)]
+		var gi = groups.findIndex(function (g) { return g.opts.some(function (o) { return o.v === pick.v }) })
+		curGroup = gi
+		;[].forEach.call(gbox.children, function (b, i) { b.classList.toggle('sel', i === gi) })
+		selectGroup(gi)
+		;[].forEach.call(sbox.children, function (b) {
+			if (b.textContent === pick.t) b.click()
+		})
+	}
+
+	// ---- 缩略图左右切换相邻剧本 ----
+	function goTo(delta) {
+		var cur = flat.findIndex(function (o) { return o.v === hid.value })
+		var idx = (cur + delta + flat.length) % flat.length
+		var pick = flat[idx]
+		var gi = groups.findIndex(function (g) { return g.opts.some(function (o) { return o.v === pick.v }) })
+		selectGroup(gi)
+		;[].forEach.call(sbox.children, function (b) {
+			if (b.textContent === pick.t) b.click()
+		})
+	}
+	document.getElementById('ccn_prev').onclick = function () { goTo(-1) }
+	document.getElementById('ccn_next').onclick = function () { goTo(1) }
+
+	// ---- 缩略图（真实瓦片，含多瓦片河流旋转）----
+	function refreshThumb() {
+		if (!dirMap) { thumb.textContent = '地图预览加载中…'; return }
+		var dir = dirMap[hid.value]
+		if (!dir) { thumb.textContent = '无预览'; return }
+		fetch(APP_BASE + 'extracted/' + encodeURIComponent(dir) + '/map.json')
+			.then(function (r) { return r.json() })
+			.then(function (m) { thumb.innerHTML = thumbSVG(m) })
+			.catch(function () { thumb.textContent = '预览不可用' })
+	}
+
+	function thumbSVG(m) {
+		var tiles = m.tiles || []
+		var R = 28, CD = Math.sqrt(3) * R, RD = 1.5 * R, OFF = R + 4
+		var W = OFF * 2 + 12 * CD + CD / 2, H = OFF * 2 + 9 * RD + R
+		var s = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + H + '">'
+		tiles.forEach(function (t) {
+			var x = OFF + t.col * CD + (t.row % 2) * CD / 2
+			var y = OFF + t.row * RD
+			var rivers = (t.rivers && t.rivers.length) ? t.rivers : null
+			var render = function (name, rot) {
+				var tf = rot ? ' transform="rotate(' + rot + ',' + x.toFixed(1) + ',' + y.toFixed(1) + ')"' : ''
+				s += '<image href="' + tileImage(name) + '" x="' + (x - CD / 2).toFixed(1) + '" y="' + (y - R).toFixed(1) + '" width="' + CD.toFixed(1) + '" height="' + (2 * R).toFixed(1) + '"' + tf + '/>'
+			}
+			if (rivers) rivers.forEach(function (rv) { render(rv.name, rv.rot) })
+			else render(t.terrainName, 0)
+		})
+		;(m.setupUnits || []).forEach(function (u) {
+			var rc = u.hex.split(',').map(Number)
+			if (rc.length < 2) return
+			var x = OFF + rc[1] * CD + (rc[0] % 2) * CD / 2
+			var y = OFF + rc[0] * RD
+			// 算子图片（优先使用兵力对应图，军官用单独图）
+			var imgFile = u.pieceImage
+			if (!imgFile && u.images && u.images.length) {
+				var lv = (u.level >= 1 && u.level <= u.images.length) ? u.level - 1 : 0
+				imgFile = u.images[lv]
+			}
+			// 兜底配图：部分剧本 setupUnits 缺 images（如法国掷弹兵），按单位名补齐
+			if (!imgFile && unitImgIndex) {
+				for (var sfi = 0; sfi < 4 && !imgFile; sfi++) {
+					var cand = u.name + (sfi === 0 ? '' : (sfi === 1 ? '3' : (sfi === 2 ? '2' : '1'))) + '.png'
+					if (unitImgIndex[cand]) imgFile = cand
+				}
+			}
+			var rel = imgFile && unitImgIndex && unitImgIndex[imgFile]
+			if (Array.isArray(rel)) rel = rel[0]
+			if (rel) {
+				// 等比例缩小（保持算子 1:1.4 比例，接近游戏内观感）；中文路径需编码
+				var w = CD * 0.6, h = w * 1.4
+				s += '<image href="' + encodeURI(APP_BASE + 'images_organized/' + rel) + '" x="' + (x - w / 2).toFixed(1) + '" y="' + (y - h / 2).toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + h.toFixed(1) + '"/>'
+				// 兵力角标（军官不显示）
+				if (!u.pieceImage) {
+					s += '<circle cx="' + (x + w / 2 - 3).toFixed(1) + '" cy="' + (y + h / 2 - 3).toFixed(1) + '" r="4" fill="rgba(10,12,10,0.85)" stroke="#fff" stroke-width="0.5"/>'
+					s += '<text x="' + (x + w / 2 - 3).toFixed(1) + '" y="' + (y + h / 2 - 1.4).toFixed(1) + '" font-size="4.5" fill="#fff" text-anchor="middle" font-weight="bold">' + (u.level || 1) + '</text>'
+				}
+			} else {
+				var c = u.side === 'french' ? '#2b5aa8' : '#b03a2e'
+				s += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="4" fill="' + c + '" stroke="#fff" stroke-width="1" opacity="0.9"/>'
+			}
+		})
+		s += '</svg>'
+		return s
+	}
+
+	// ---- 初始选中 ----
+	var gi0 = groups.findIndex(function (g) { return g.opts.some(function (o) { return o.v === current }) })
+	selectGroup(gi0 < 0 ? 0 : gi0)
+})()
+</script>

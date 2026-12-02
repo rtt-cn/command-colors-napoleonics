@@ -1,0 +1,24 @@
+{
+ "name": "剧本35",
+ "totalPieces": 214,
+ "units": 51,
+ "french": 23,
+ "allied": 28,
+ "other": 0,
+ "terrain": 14,
+ "terrainCounts": {
+  "森林": 6,
+  "高地战壕3": 1,
+  "高地": 1,
+  "城镇": 3,
+  "湖": 1,
+  "高地战壕4": 2
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 87
+}

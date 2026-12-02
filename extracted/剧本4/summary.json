@@ -1,0 +1,25 @@
+{
+ "name": "剧本4",
+ "totalPieces": 202,
+ "units": 21,
+ "french": 12,
+ "allied": 9,
+ "other": 0,
+ "terrain": 32,
+ "terrainCounts": {
+  "直河": 9,
+  "直桥": 1,
+  "弯河": 5,
+  "森林": 8,
+  "高地": 7,
+  "城镇": 1,
+  "城堡": 1
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 62
+}

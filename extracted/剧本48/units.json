@@ -1,0 +1,612 @@
+{
+ "french": [
+  {
+   "name": "法国将军",
+   "x": 1460,
+   "y": 1252,
+   "hex": "9,9",
+   "side": "french",
+   "level": null,
+   "pieceImage": "法国将军.png"
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 498,
+   "y": 867,
+   "hex": "6,3",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻步兵",
+   "x": 646,
+   "y": 867,
+   "hex": "6,4",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻步兵.png",
+    "法国轻步兵3.png",
+    "法国轻步兵2.png",
+    "法国轻步兵1.png"
+   ]
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 868,
+   "y": 996,
+   "hex": "7,5",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻骑兵",
+   "x": 1312,
+   "y": 1252,
+   "hex": "9,8",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻骑兵.png",
+    "法国轻骑兵3.png",
+    "法国轻骑兵2.png",
+    "法国轻骑兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻步兵",
+   "x": 1609,
+   "y": 739,
+   "hex": "5,10",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻步兵.png",
+    "法国轻步兵3.png",
+    "法国轻步兵2.png",
+    "法国轻步兵1.png"
+   ]
+  },
+  {
+   "name": "法国将军",
+   "x": 424,
+   "y": 996,
+   "hex": "7,2",
+   "side": "french",
+   "level": null,
+   "pieceImage": "法国将军.png"
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 350,
+   "y": 867,
+   "hex": "6,2",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻步兵",
+   "x": 202,
+   "y": 867,
+   "hex": "6,1",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻步兵.png",
+    "法国轻步兵3.png",
+    "法国轻步兵2.png",
+    "法国轻步兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻骑兵",
+   "x": 1757,
+   "y": 1252,
+   "hex": "9,11",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻骑兵.png",
+    "法国轻骑兵3.png",
+    "法国轻骑兵2.png",
+    "法国轻骑兵1.png"
+   ]
+  },
+  {
+   "name": "法国将军",
+   "x": 1164,
+   "y": 996,
+   "hex": "7,7",
+   "side": "french",
+   "level": null,
+   "pieceImage": "法国将军.png"
+  },
+  {
+   "name": "法国将军",
+   "x": 1683,
+   "y": 867,
+   "hex": "6,11",
+   "side": "french",
+   "level": null,
+   "pieceImage": "法国将军.png"
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 1090,
+   "y": 867,
+   "hex": "6,7",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻骑兵",
+   "x": 1609,
+   "y": 1252,
+   "hex": "9,10",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻骑兵.png",
+    "法国轻骑兵3.png",
+    "法国轻骑兵2.png",
+    "法国轻骑兵1.png"
+   ]
+  },
+  {
+   "name": "法国轻步兵",
+   "x": 1238,
+   "y": 867,
+   "hex": "6,8",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国轻步兵.png",
+    "法国轻步兵3.png",
+    "法国轻步兵2.png",
+    "法国轻步兵1.png"
+   ]
+  },
+  {
+   "name": "法国掷弹兵",
+   "x": 1164,
+   "y": 996,
+   "hex": "7,7",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png"
+  },
+  {
+   "name": "法国线列步兵",
+   "x": 1757,
+   "y": 739,
+   "hex": "5,11",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国线列步兵.png",
+    "法国线列步兵3.png",
+    "法国线列步兵2.png",
+    "法国线列步兵1.png"
+   ]
+  },
+  {
+   "name": "法国炮兵",
+   "x": 276,
+   "y": 996,
+   "hex": "7,1",
+   "side": "french",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "法国炮兵.png",
+    "法国炮兵2.png",
+    "法国炮兵1.png"
+   ]
+  }
+ ],
+ "allied": [
+  {
+   "name": "普鲁士将军",
+   "x": 1757,
+   "y": 226,
+   "hex": "1,11",
+   "side": "allied",
+   "level": null,
+   "pieceImage": "普鲁士将军.png"
+  },
+  {
+   "name": "普鲁士掷弹兵",
+   "x": 424,
+   "y": 226,
+   "hex": "1,2",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士掷弹兵.png",
+    "普鲁士掷弹兵3.png",
+    "普鲁士掷弹兵2.png",
+    "普鲁士掷弹兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士轻步兵",
+   "x": 1535,
+   "y": 354,
+   "hex": "2,10",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士轻步兵.png",
+    "普鲁士轻步兵3.png",
+    "普鲁士轻步兵2.png",
+    "普鲁士轻步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士将军",
+   "x": 1312,
+   "y": 226,
+   "hex": "1,8",
+   "side": "allied",
+   "level": null,
+   "pieceImage": "普鲁士将军.png"
+  },
+  {
+   "name": "普鲁士线列步兵",
+   "x": 498,
+   "y": 354,
+   "hex": "2,3",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士线列步兵.png",
+    "普鲁士线列步兵3.png",
+    "普鲁士线列步兵2.png",
+    "普鲁士线列步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士线列步兵",
+   "x": 1683,
+   "y": 354,
+   "hex": "2,11",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士线列步兵.png",
+    "普鲁士线列步兵3.png",
+    "普鲁士线列步兵2.png",
+    "普鲁士线列步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士轻步兵",
+   "x": 1238,
+   "y": 354,
+   "hex": "2,8",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士轻步兵.png",
+    "普鲁士轻步兵3.png",
+    "普鲁士轻步兵2.png",
+    "普鲁士轻步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士线列步兵",
+   "x": 794,
+   "y": 354,
+   "hex": "2,5",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士线列步兵.png",
+    "普鲁士线列步兵3.png",
+    "普鲁士线列步兵2.png",
+    "普鲁士线列步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士轻骑兵",
+   "x": 1609,
+   "y": 226,
+   "hex": "1,10",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士轻骑兵.png",
+    "普鲁士轻骑兵2.png",
+    "普鲁士轻骑兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士轻步兵",
+   "x": 202,
+   "y": 354,
+   "hex": "2,1",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士轻步兵.png",
+    "普鲁士轻步兵3.png",
+    "普鲁士轻步兵2.png",
+    "普鲁士轻步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士炮兵",
+   "x": 942,
+   "y": 354,
+   "hex": "2,6",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士炮兵.png",
+    "普鲁士炮兵2.png",
+    "普鲁士炮兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士民兵",
+   "x": 1016,
+   "y": 226,
+   "hex": "1,6",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士民兵.png",
+    "普鲁士民兵3.png",
+    "普鲁士民兵2.png",
+    "普鲁士民兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士炮兵",
+   "x": 646,
+   "y": 354,
+   "hex": "2,4",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士炮兵.png",
+    "普鲁士炮兵2.png",
+    "普鲁士炮兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士民兵",
+   "x": 276,
+   "y": 226,
+   "hex": "1,1",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士民兵.png",
+    "普鲁士民兵3.png",
+    "普鲁士民兵2.png",
+    "普鲁士民兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士民兵",
+   "x": 720,
+   "y": 226,
+   "hex": "1,4",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士民兵.png",
+    "普鲁士民兵3.png",
+    "普鲁士民兵2.png",
+    "普鲁士民兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士炮兵",
+   "x": 1831,
+   "y": 354,
+   "hex": "2,12",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士炮兵.png",
+    "普鲁士炮兵2.png",
+    "普鲁士炮兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士民兵枪骑兵",
+   "x": 1905,
+   "y": 226,
+   "hex": "1,12",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士民兵骑兵.png",
+    "普鲁士民兵骑兵2.png",
+    "普鲁士民兵骑兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士民兵",
+   "x": 1164,
+   "y": 226,
+   "hex": "1,7",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士民兵.png",
+    "普鲁士民兵3.png",
+    "普鲁士民兵2.png",
+    "普鲁士民兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士轻骑兵",
+   "x": 1460,
+   "y": 226,
+   "hex": "1,9",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士轻骑兵.png",
+    "普鲁士轻骑兵2.png",
+    "普鲁士轻骑兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士炮兵",
+   "x": 1386,
+   "y": 354,
+   "hex": "2,9",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士炮兵.png",
+    "普鲁士炮兵2.png",
+    "普鲁士炮兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士将军",
+   "x": 424,
+   "y": 226,
+   "hex": "1,2",
+   "side": "allied",
+   "level": null,
+   "pieceImage": "普鲁士将军.png"
+  },
+  {
+   "name": "普鲁士预备步兵",
+   "x": 350,
+   "y": 354,
+   "hex": "2,2",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士预备步兵.png",
+    "普鲁士预备步兵3.png",
+    "普鲁士预备步兵2.png",
+    "普鲁士预备步兵1.png"
+   ]
+  },
+  {
+   "name": "普鲁士预备步兵",
+   "x": 1090,
+   "y": 354,
+   "hex": "2,7",
+   "side": "allied",
+   "level": 1,
+   "pieceImage": "试点.png",
+   "images": [
+    "普鲁士预备步兵.png",
+    "普鲁士预备步兵3.png",
+    "普鲁士预备步兵2.png",
+    "普鲁士预备步兵1.png"
+   ]
+  }
+ ],
+ "other": [
+  {
+   "name": "铁十字",
+   "x": 942,
+   "y": 98,
+   "hex": "0,6",
+   "side": "other",
+   "level": null,
+   "pieceImage": "IronWill.png"
+  },
+  {
+   "name": "铁十字",
+   "x": 794,
+   "y": 98,
+   "hex": "0,5",
+   "side": "other",
+   "level": null,
+   "pieceImage": "IronWill.png"
+  },
+  {
+   "name": "铁十字",
+   "x": 1386,
+   "y": 98,
+   "hex": "0,9",
+   "side": "other",
+   "level": null,
+   "pieceImage": "IronWill.png"
+  },
+  {
+   "name": "铁十字",
+   "x": 1238,
+   "y": 98,
+   "hex": "0,8",
+   "side": "other",
+   "level": null,
+   "pieceImage": "IronWill.png"
+  },
+  {
+   "name": "铁十字",
+   "x": 1090,
+   "y": 98,
+   "hex": "0,7",
+   "side": "other",
+   "level": null,
+   "pieceImage": "IronWill.png"
+  }
+ ]
+}

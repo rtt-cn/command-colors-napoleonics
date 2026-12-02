@@ -1,0 +1,24 @@
+{
+ "name": "本体03",
+ "totalPieces": 224,
+ "units": 39,
+ "french": 19,
+ "allied": 19,
+ "other": 1,
+ "terrain": 38,
+ "terrainCounts": {
+  "高地": 18,
+  "森林": 7,
+  "崎岖高地": 4,
+  "城镇": 3,
+  "直河": 5,
+  "弯河": 1
+ },
+ "cards": 140,
+ "cardCounts": {
+  "指挥卡": 90,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 98
+}

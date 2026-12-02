@@ -1,0 +1,24 @@
+{
+ "name": "21",
+ "totalPieces": 199,
+ "units": 30,
+ "french": 16,
+ "allied": 12,
+ "other": 2,
+ "terrain": 20,
+ "terrainCounts": {
+  "直河": 6,
+  "弯河": 1,
+  "湿地": 5,
+  "高地": 3,
+  "城镇": 4,
+  "森林": 1
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 68
+}

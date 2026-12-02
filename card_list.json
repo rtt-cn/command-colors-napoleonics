@@ -1,0 +1,312 @@
+[
+  {
+    "name": "仓促方阵1",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "先手战斗1",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "军官撤退",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "军官激活3",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "军官重组3",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "卓越战术2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "反冲锋2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "反击战术2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "呼叫预备队2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "坚守军官2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "工兵1",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "战场烟幕1",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "步兵先手战斗",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "步兵前进军官",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "步兵射击军官2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "步兵激励军官2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "步兵训练2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "步兵近战军官2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "法国炮兵",
+    "zone": "战术卡",
+    "source": "埃斯皮诺萨"
+  },
+  {
+    "name": "炮兵战术2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "炮兵部署2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "环孔建筑1",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "突破方阵2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "补给短缺1",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "轻步兵突袭2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "霰弹炮2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "骑兵军官2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "骑兵前进2",
+    "zone": "战术卡",
+    "source": "01"
+  },
+  {
+    "name": "IronWill",
+    "zone": "指挥卡",
+    "source": "普鲁士01"
+  },
+  {
+    "name": "marsh_BayonetCharge(3)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_Bombard(2)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_CavalryCharge(3)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_ColdSteel(1)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_CounterAttack(2)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_Elan(2)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_FireAndHold(3)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_ForceMarch(4)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_LaGrandeManoeuvre(2)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_Leadership(3)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_Rally(2)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_TakeCommandAny(3)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_TakeCommandCenter(1)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_TakeCommandLeft(1)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "marsh_TakeCommandRight(1)",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "中线攻击",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "中线突击",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "中路侦察",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "中路试探",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "侦察",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "侧翼攻击",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "前进",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "协同进攻",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "反法旗帜数",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "右线攻击",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "右线突击",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "右翼侦察",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "右翼试探",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "左移侦察",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "左线攻击",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "左线突击",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "左线试探",
+    "zone": "指挥卡",
+    "source": "01"
+  },
+  {
+    "name": "法军旗帜数",
+    "zone": "指挥卡",
+    "source": "01"
+  }
+]

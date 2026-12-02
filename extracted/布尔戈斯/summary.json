@@ -1,0 +1,22 @@
+{
+ "name": "布尔戈斯",
+ "totalPieces": 206,
+ "units": 37,
+ "french": 19,
+ "allied": 16,
+ "other": 2,
+ "terrain": 20,
+ "terrainCounts": {
+  "弯河": 7,
+  "直河": 2,
+  "城镇": 3,
+  "森林": 8
+ },
+ "cards": 142,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 75
+}

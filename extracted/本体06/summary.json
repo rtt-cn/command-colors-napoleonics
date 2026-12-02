@@ -1,0 +1,26 @@
+{
+ "name": "本体06",
+ "totalPieces": 204,
+ "units": 35,
+ "french": 19,
+ "allied": 14,
+ "other": 2,
+ "terrain": 22,
+ "terrainCounts": {
+  "弯河": 2,
+  "直河": 3,
+  "弯桥": 1,
+  "高地": 9,
+  "森林": 2,
+  "城镇": 2,
+  "风车": 1,
+  "战壕3": 2
+ },
+ "cards": 140,
+ "cardCounts": {
+  "指挥卡": 90,
+  "战术卡": 50
+ },
+ "dice": 7,
+ "stacks": 91
+}

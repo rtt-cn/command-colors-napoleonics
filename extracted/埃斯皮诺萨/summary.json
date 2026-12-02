@@ -1,0 +1,24 @@
+{
+ "name": "埃斯皮诺萨",
+ "totalPieces": 227,
+ "units": 41,
+ "french": 20,
+ "allied": 20,
+ "other": 1,
+ "terrain": 36,
+ "terrainCounts": {
+  "直河": 7,
+  "弯河": 2,
+  "高地": 11,
+  "森林": 11,
+  "城镇": 4,
+  "河流源头": 1
+ },
+ "cards": 143,
+ "cardCounts": {
+  "指挥卡": 92,
+  "战术卡": 51
+ },
+ "dice": 7,
+ "stacks": 87
+}
